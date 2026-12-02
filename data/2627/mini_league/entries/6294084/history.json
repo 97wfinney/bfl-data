@@ -179,6 +179,21 @@
       "event_transfers": 2,
       "event_transfers_cost": 4,
       "points_on_bench": 10
+    },
+    {
+      "event": 13,
+      "points": 0,
+      "total_points": 630,
+      "rank": 1467303,
+      "rank_sort": 4940161,
+      "overall_rank": 5563072,
+      "percentile_rank": 15,
+      "overall_rank_percentage": "49",
+      "bank": 75,
+      "value": 1019,
+      "event_transfers": 0,
+      "event_transfers_cost": 0,
+      "points_on_bench": 0
     }
   ],
   "past": [
@@ -223,6 +238,11 @@
       "name": "bboost",
       "time": "2026-10-16T18:16:49.788694Z",
       "event": 7
+    },
+    {
+      "name": "freehit",
+      "time": "2026-11-30T22:52:42.956101Z",
+      "event": 13
     }
   ]
 }

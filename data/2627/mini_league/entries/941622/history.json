@@ -179,6 +179,21 @@
       "event_transfers": 0,
       "event_transfers_cost": 0,
       "points_on_bench": 12
+    },
+    {
+      "event": 13,
+      "points": 9,
+      "total_points": 753,
+      "rank": 277476,
+      "rank_sort": 283569,
+      "overall_rank": 567278,
+      "percentile_rank": 5,
+      "overall_rank_percentage": "5",
+      "bank": 0,
+      "value": 1028,
+      "event_transfers": 2,
+      "event_transfers_cost": 0,
+      "points_on_bench": 0
     }
   ],
   "past": [
@@ -219,5 +234,11 @@
       "rank_percentage": "2"
     }
   ],
-  "chips": []
+  "chips": [
+    {
+      "name": "bboost",
+      "time": "2026-12-01T18:19:33.389505Z",
+      "event": 13
+    }
+  ]
 }

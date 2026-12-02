@@ -1,7 +1,7 @@
 {
   "season": "2627",
-  "gw": 12,
-  "generated_at": "2026-12-01T03:00:06.527423+00:00",
+  "gw": 13,
+  "generated_at": "2026-12-02T03:00:14.448044+00:00",
   "manager_count": 26,
   "players": [
     {
@@ -9,11 +9,11 @@
       "web_name": "Haaland",
       "team": "MCI",
       "pos": "FWD",
-      "owned": 21,
-      "owned_pct": 80.8,
-      "started": 20,
-      "captained": 9,
-      "captained_pct": 34.6,
+      "owned": 22,
+      "owned_pct": 84.6,
+      "started": 21,
+      "captained": 12,
+      "captained_pct": 46.2,
       "benched": 1,
       "owners": null
     },
@@ -22,12 +22,12 @@
       "web_name": "N.Jackson",
       "team": "AVL",
       "pos": "FWD",
-      "owned": 17,
-      "owned_pct": 65.4,
-      "started": 17,
-      "captained": 4,
-      "captained_pct": 15.4,
-      "benched": 0,
+      "owned": 16,
+      "owned_pct": 61.5,
+      "started": 15,
+      "captained": 1,
+      "captained_pct": 3.8,
+      "benched": 1,
       "owners": null
     },
     {
@@ -38,19 +38,6 @@
       "owned": 16,
       "owned_pct": 61.5,
       "started": 15,
-      "captained": 2,
-      "captained_pct": 7.7,
-      "benched": 1,
-      "owners": null
-    },
-    {
-      "element": 8,
-      "web_name": "Calafiori",
-      "team": "ARS",
-      "pos": "DEF",
-      "owned": 14,
-      "owned_pct": 53.8,
-      "started": 13,
       "captained": 0,
       "captained_pct": 0.0,
       "benched": 1,
@@ -70,16 +57,42 @@
       "owners": null
     },
     {
+      "element": 8,
+      "web_name": "Calafiori",
+      "team": "ARS",
+      "pos": "DEF",
+      "owned": 14,
+      "owned_pct": 53.8,
+      "started": 10,
+      "captained": 0,
+      "captained_pct": 0.0,
+      "benched": 4,
+      "owners": null
+    },
+    {
+      "element": 366,
+      "web_name": "Wirtz",
+      "team": "LIV",
+      "pos": "MID",
+      "owned": 13,
+      "owned_pct": 50.0,
+      "started": 13,
+      "captained": 5,
+      "captained_pct": 19.2,
+      "benched": 0,
+      "owners": null
+    },
+    {
       "element": 31,
       "web_name": "Konsa",
       "team": "ARS",
       "pos": "DEF",
       "owned": 12,
       "owned_pct": 46.2,
-      "started": 7,
+      "started": 12,
       "captained": 0,
       "captained_pct": 0.0,
-      "benched": 5,
+      "benched": 0,
       "owners": null
     },
     {
@@ -89,16 +102,29 @@
       "pos": "DEF",
       "owned": 11,
       "owned_pct": 42.3,
-      "started": 10,
+      "started": 8,
       "captained": 0,
       "captained_pct": 0.0,
+      "benched": 3,
+      "owners": null
+    },
+    {
+      "element": 79,
+      "web_name": "Evanilson",
+      "team": "BOU",
+      "pos": "FWD",
+      "owned": 10,
+      "owned_pct": 38.5,
+      "started": 9,
+      "captained": 1,
+      "captained_pct": 3.8,
       "benched": 1,
       "owners": null
     },
     {
-      "element": 496,
-      "web_name": "Kinsky",
-      "team": "TOT",
+      "element": 1,
+      "web_name": "Raya",
+      "team": "ARS",
       "pos": "GKP",
       "owned": 10,
       "owned_pct": 38.5,
@@ -109,42 +135,16 @@
       "owners": null
     },
     {
-      "element": 154,
-      "web_name": "Palmer",
-      "team": "CHE",
-      "pos": "MID",
+      "element": 496,
+      "web_name": "Kinsky",
+      "team": "TOT",
+      "pos": "GKP",
       "owned": 10,
       "owned_pct": 38.5,
-      "started": 9,
+      "started": 8,
       "captained": 0,
       "captained_pct": 0.0,
-      "benched": 1,
-      "owners": null
-    },
-    {
-      "element": 79,
-      "web_name": "Evanilson",
-      "team": "BOU",
-      "pos": "FWD",
-      "owned": 9,
-      "owned_pct": 34.6,
-      "started": 9,
-      "captained": 2,
-      "captained_pct": 7.7,
-      "benched": 0,
-      "owners": null
-    },
-    {
-      "element": 1,
-      "web_name": "Raya",
-      "team": "ARS",
-      "pos": "GKP",
-      "owned": 9,
-      "owned_pct": 34.6,
-      "started": 4,
-      "captained": 0,
-      "captained_pct": 0.0,
-      "benched": 5,
+      "benched": 2,
       "owners": null
     },
     {
@@ -154,10 +154,10 @@
       "pos": "MID",
       "owned": 9,
       "owned_pct": 34.6,
-      "started": 8,
+      "started": 9,
       "captained": 0,
       "captained_pct": 0.0,
-      "benched": 1,
+      "benched": 0,
       "owners": null
     },
     {
@@ -181,22 +181,9 @@
       "owned": 8,
       "owned_pct": 30.8,
       "started": 7,
-      "captained": 2,
-      "captained_pct": 7.7,
-      "benched": 1,
-      "owners": null
-    },
-    {
-      "element": 366,
-      "web_name": "Wirtz",
-      "team": "LIV",
-      "pos": "MID",
-      "owned": 8,
-      "owned_pct": 30.8,
-      "started": 8,
       "captained": 1,
       "captained_pct": 3.8,
-      "benched": 0,
+      "benched": 1,
       "owners": null
     },
     {
@@ -206,10 +193,10 @@
       "pos": "GKP",
       "owned": 8,
       "owned_pct": 30.8,
-      "started": 6,
+      "started": 3,
       "captained": 0,
       "captained_pct": 0.0,
-      "benched": 2,
+      "benched": 5,
       "owners": null
     },
     {
@@ -226,16 +213,42 @@
       "owners": null
     },
     {
+      "element": 480,
+      "web_name": "Gibbs-White",
+      "team": "NFO",
+      "pos": "MID",
+      "owned": 8,
+      "owned_pct": 30.8,
+      "started": 8,
+      "captained": 0,
+      "captained_pct": 0.0,
+      "benched": 0,
+      "owners": null
+    },
+    {
+      "element": 154,
+      "web_name": "Palmer",
+      "team": "CHE",
+      "pos": "MID",
+      "owned": 8,
+      "owned_pct": 30.8,
+      "started": 7,
+      "captained": 0,
+      "captained_pct": 0.0,
+      "benched": 1,
+      "owners": null
+    },
+    {
       "element": 112,
       "web_name": "Van Hecke",
       "team": "TOT",
       "pos": "DEF",
       "owned": 7,
       "owned_pct": 26.9,
-      "started": 5,
+      "started": 7,
       "captained": 0,
       "captained_pct": 0.0,
-      "benched": 2,
+      "benched": 0,
       "owners": null
     },
     {
@@ -271,48 +284,35 @@
       "pos": "DEF",
       "owned": 6,
       "owned_pct": 23.1,
-      "started": 4,
+      "started": 6,
       "captained": 0,
       "captained_pct": 0.0,
-      "benched": 2,
+      "benched": 0,
       "owners": null
     },
     {
-      "element": 94,
-      "web_name": "Schade",
-      "team": "BRE",
-      "pos": "MID",
+      "element": 356,
+      "web_name": "Virgil",
+      "team": "LIV",
+      "pos": "DEF",
       "owned": 6,
       "owned_pct": 23.1,
-      "started": 3,
+      "started": 6,
       "captained": 0,
       "captained_pct": 0.0,
-      "benched": 3,
+      "benched": 0,
       "owners": null
     },
     {
-      "element": 480,
-      "web_name": "Gibbs-White",
-      "team": "NFO",
-      "pos": "MID",
-      "owned": 6,
-      "owned_pct": 23.1,
-      "started": 5,
-      "captained": 0,
-      "captained_pct": 0.0,
-      "benched": 1,
-      "owners": null
-    },
-    {
-      "element": 330,
-      "web_name": "Bogle",
-      "team": "LEE",
+      "element": 277,
+      "web_name": "Egan",
+      "team": "HUL",
       "pos": "DEF",
       "owned": 5,
       "owned_pct": 19.2,
       "started": 4,
-      "captained": 1,
-      "captained_pct": 3.8,
+      "captained": 0,
+      "captained_pct": 0.0,
       "benched": 1,
       "owners": null
     },
@@ -330,36 +330,10 @@
       "owners": null
     },
     {
-      "element": 277,
-      "web_name": "Egan",
-      "team": "HUL",
-      "pos": "DEF",
-      "owned": 5,
-      "owned_pct": 19.2,
-      "started": 3,
-      "captained": 0,
-      "captained_pct": 0.0,
-      "benched": 2,
-      "owners": null
-    },
-    {
-      "element": 384,
-      "web_name": "Donnarumma",
-      "team": "MCI",
-      "pos": "GKP",
-      "owned": 5,
-      "owned_pct": 19.2,
-      "started": 2,
-      "captained": 0,
-      "captained_pct": 0.0,
-      "benched": 3,
-      "owners": null
-    },
-    {
-      "element": 504,
-      "web_name": "Vuskovic",
-      "team": "BHA",
-      "pos": "DEF",
+      "element": 453,
+      "web_name": "Barnes",
+      "team": "NEW",
+      "pos": "MID",
       "owned": 5,
       "owned_pct": 19.2,
       "started": 5,
@@ -369,23 +343,10 @@
       "owners": null
     },
     {
-      "element": 127,
-      "web_name": "Gomez",
-      "team": "BHA",
-      "pos": "MID",
-      "owned": 4,
-      "owned_pct": 15.4,
-      "started": 4,
-      "captained": 0,
-      "captained_pct": 0.0,
-      "benched": 0,
-      "owners": null
-    },
-    {
-      "element": 356,
-      "web_name": "Virgil",
-      "team": "LIV",
-      "pos": "DEF",
+      "element": 384,
+      "web_name": "Donnarumma",
+      "team": "MCI",
+      "pos": "GKP",
       "owned": 4,
       "owned_pct": 15.4,
       "started": 3,
@@ -401,16 +362,16 @@
       "pos": "FWD",
       "owned": 4,
       "owned_pct": 15.4,
-      "started": 3,
+      "started": 1,
       "captained": 0,
       "captained_pct": 0.0,
-      "benched": 1,
+      "benched": 3,
       "owners": null
     },
     {
-      "element": 229,
-      "web_name": "Tarkowski",
-      "team": "EVE",
+      "element": 330,
+      "web_name": "Bogle",
+      "team": "LEE",
       "pos": "DEF",
       "owned": 4,
       "owned_pct": 15.4,
@@ -421,9 +382,9 @@
       "owners": null
     },
     {
-      "element": 173,
-      "web_name": "Thomas",
-      "team": "COV",
+      "element": 504,
+      "web_name": "Vuskovic",
+      "team": "BHA",
       "pos": "DEF",
       "owned": 4,
       "owned_pct": 15.4,
@@ -434,29 +395,55 @@
       "owners": null
     },
     {
-      "element": 572,
-      "web_name": "Tzolakis",
-      "team": "HUL",
-      "pos": "GKP",
-      "owned": 3,
-      "owned_pct": 11.5,
-      "started": 2,
+      "element": 94,
+      "web_name": "Schade",
+      "team": "BRE",
+      "pos": "MID",
+      "owned": 4,
+      "owned_pct": 15.4,
+      "started": 3,
       "captained": 0,
       "captained_pct": 0.0,
       "benched": 1,
       "owners": null
     },
     {
-      "element": 388,
-      "web_name": "Guéhi",
-      "team": "MCI",
+      "element": 173,
+      "web_name": "Thomas",
+      "team": "COV",
       "pos": "DEF",
-      "owned": 3,
-      "owned_pct": 11.5,
-      "started": 2,
+      "owned": 4,
+      "owned_pct": 15.4,
+      "started": 3,
       "captained": 0,
       "captained_pct": 0.0,
       "benched": 1,
+      "owners": null
+    },
+    {
+      "element": 127,
+      "web_name": "Gomez",
+      "team": "BHA",
+      "pos": "MID",
+      "owned": 3,
+      "owned_pct": 11.5,
+      "started": 1,
+      "captained": 0,
+      "captained_pct": 0.0,
+      "benched": 2,
+      "owners": null
+    },
+    {
+      "element": 572,
+      "web_name": "Tzolakis",
+      "team": "HUL",
+      "pos": "GKP",
+      "owned": 3,
+      "owned_pct": 11.5,
+      "started": 1,
+      "captained": 0,
+      "captained_pct": 0.0,
+      "benched": 2,
       "owners": null
     },
     {
@@ -486,22 +473,9 @@
       "owners": null
     },
     {
-      "element": 13,
-      "web_name": "Rice",
-      "team": "ARS",
-      "pos": "MID",
-      "owned": 3,
-      "owned_pct": 11.5,
-      "started": 3,
-      "captained": 0,
-      "captained_pct": 0.0,
-      "benched": 0,
-      "owners": null
-    },
-    {
-      "element": 542,
-      "web_name": "E.Le Fée",
-      "team": "SUN",
+      "element": 236,
+      "web_name": "Dewsbury-Hall",
+      "team": "EVE",
       "pos": "MID",
       "owned": 3,
       "owned_pct": 11.5,
@@ -512,16 +486,16 @@
       "owners": null
     },
     {
-      "element": 236,
-      "web_name": "Dewsbury-Hall",
-      "team": "EVE",
+      "element": 290,
+      "web_name": "Slater",
+      "team": "HUL",
       "pos": "MID",
       "owned": 3,
       "owned_pct": 11.5,
-      "started": 2,
+      "started": 3,
       "captained": 0,
       "captained_pct": 0.0,
-      "benched": 1,
+      "benched": 0,
       "owners": null
     },
     {
@@ -538,29 +512,16 @@
       "owners": null
     },
     {
-      "element": 290,
-      "web_name": "Slater",
-      "team": "HUL",
-      "pos": "MID",
-      "owned": 3,
-      "owned_pct": 11.5,
-      "started": 2,
-      "captained": 0,
-      "captained_pct": 0.0,
-      "benched": 1,
-      "owners": null
-    },
-    {
       "element": 305,
       "web_name": "Davis",
       "team": "IPS",
       "pos": "DEF",
       "owned": 3,
       "owned_pct": 11.5,
-      "started": 1,
+      "started": 2,
       "captained": 0,
       "captained_pct": 0.0,
-      "benched": 2,
+      "benched": 1,
       "owners": null
     },
     {
@@ -577,6 +538,22 @@
       "owners": [
         "Abi Speight",
         "David Bailey"
+      ]
+    },
+    {
+      "element": 362,
+      "web_name": "Jacquet",
+      "team": "LIV",
+      "pos": "DEF",
+      "owned": 2,
+      "owned_pct": 7.7,
+      "started": 2,
+      "captained": 1,
+      "captained_pct": 3.8,
+      "benched": 0,
+      "owners": [
+        "Jamie Mitchell",
+        "Louis Grimoldby"
       ]
     },
     {
@@ -602,10 +579,10 @@
       "pos": "GKP",
       "owned": 2,
       "owned_pct": 7.7,
-      "started": 1,
+      "started": 0,
       "captained": 0,
       "captained_pct": 0.0,
-      "benched": 1,
+      "benched": 2,
       "owners": [
         "Georg Coakley",
         "Jamie Mitchell"
@@ -644,10 +621,58 @@
       ]
     },
     {
-      "element": 156,
-      "web_name": "Neto",
-      "team": "CHE",
+      "element": 502,
+      "web_name": "Robertson",
+      "team": "TOT",
+      "pos": "DEF",
+      "owned": 2,
+      "owned_pct": 7.7,
+      "started": 2,
+      "captained": 0,
+      "captained_pct": 0.0,
+      "benched": 0,
+      "owners": [
+        "Chris Beeden",
+        "amy warden"
+      ]
+    },
+    {
+      "element": 368,
+      "web_name": "Szoboszlai",
+      "team": "LIV",
       "pos": "MID",
+      "owned": 2,
+      "owned_pct": 7.7,
+      "started": 2,
+      "captained": 0,
+      "captained_pct": 0.0,
+      "benched": 0,
+      "owners": [
+        "Paul Alexis",
+        "amy warden"
+      ]
+    },
+    {
+      "element": 229,
+      "web_name": "Tarkowski",
+      "team": "EVE",
+      "pos": "DEF",
+      "owned": 2,
+      "owned_pct": 7.7,
+      "started": 0,
+      "captained": 0,
+      "captained_pct": 0.0,
+      "benched": 2,
+      "owners": [
+        "Georg Coakley",
+        "Phil Johnson"
+      ]
+    },
+    {
+      "element": 388,
+      "web_name": "Guéhi",
+      "team": "MCI",
+      "pos": "DEF",
       "owned": 2,
       "owned_pct": 7.7,
       "started": 1,
@@ -655,7 +680,7 @@
       "captained_pct": 0.0,
       "benched": 1,
       "owners": [
-        "Paul Alexis",
+        "Abi Speight",
         "Paul Ray"
       ]
     },
@@ -666,20 +691,20 @@
       "pos": "MID",
       "owned": 2,
       "owned_pct": 7.7,
-      "started": 1,
+      "started": 2,
       "captained": 0,
       "captained_pct": 0.0,
-      "benched": 1,
+      "benched": 0,
       "owners": [
         "Abi Speight",
         "Louis Grimoldby"
       ]
     },
     {
-      "element": 138,
-      "web_name": "Kostoulas",
-      "team": "BHA",
-      "pos": "FWD",
+      "element": 13,
+      "web_name": "Rice",
+      "team": "ARS",
+      "pos": "MID",
       "owned": 2,
       "owned_pct": 7.7,
       "started": 2,
@@ -688,7 +713,7 @@
       "benched": 0,
       "owners": [
         "Abi Speight",
-        "Chris Beeden"
+        "Mike Flynn"
       ]
     },
     {
@@ -698,10 +723,10 @@
       "pos": "GKP",
       "owned": 2,
       "owned_pct": 7.7,
-      "started": 2,
+      "started": 1,
       "captained": 0,
       "captained_pct": 0.0,
-      "benched": 0,
+      "benched": 1,
       "owners": [
         "Dan Birkinshaw",
         "Paul Alexis"
@@ -714,10 +739,10 @@
       "pos": "DEF",
       "owned": 2,
       "owned_pct": 7.7,
-      "started": 0,
+      "started": 1,
       "captained": 0,
       "captained_pct": 0.0,
-      "benched": 2,
+      "benched": 1,
       "owners": [
         "Dan Birkinshaw",
         "George Foy"
@@ -746,29 +771,13 @@
       "pos": "FWD",
       "owned": 2,
       "owned_pct": 7.7,
-      "started": 1,
+      "started": 0,
       "captained": 0,
       "captained_pct": 0.0,
-      "benched": 1,
+      "benched": 2,
       "owners": [
         "James Geary",
         "Tim Chodha"
-      ]
-    },
-    {
-      "element": 453,
-      "web_name": "Barnes",
-      "team": "NEW",
-      "pos": "MID",
-      "owned": 2,
-      "owned_pct": 7.7,
-      "started": 2,
-      "captained": 0,
-      "captained_pct": 0.0,
-      "benched": 0,
-      "owners": [
-        "George Foy",
-        "James Marshall"
       ]
     },
     {
@@ -794,20 +803,20 @@
       "pos": "DEF",
       "owned": 2,
       "owned_pct": 7.7,
-      "started": 1,
+      "started": 0,
       "captained": 0,
       "captained_pct": 0.0,
-      "benched": 1,
+      "benched": 2,
       "owners": [
         "David Tonks",
         "George Foy"
       ]
     },
     {
-      "element": 427,
-      "web_name": "Mbeumo",
-      "team": "MUN",
-      "pos": "MID",
+      "element": 350,
+      "web_name": "A.Becker",
+      "team": "LIV",
+      "pos": "GKP",
       "owned": 2,
       "owned_pct": 7.7,
       "started": 2,
@@ -815,8 +824,8 @@
       "captained_pct": 0.0,
       "benched": 0,
       "owners": [
-        "Mark Horton",
-        "Mike Flynn"
+        "Hayley Phelan",
+        "Mark Horton"
       ]
     },
     {
@@ -836,19 +845,19 @@
       ]
     },
     {
-      "element": 175,
-      "web_name": "van Ewijk",
-      "team": "COV",
-      "pos": "DEF",
+      "element": 542,
+      "web_name": "E.Le Fée",
+      "team": "SUN",
+      "pos": "MID",
       "owned": 2,
       "owned_pct": 7.7,
-      "started": 1,
+      "started": 0,
       "captained": 0,
       "captained_pct": 0.0,
-      "benched": 1,
+      "benched": 2,
       "owners": [
-        "Callum Bowness",
-        "Georg Coakley"
+        "Cathy Eckett-Brown",
+        "Vaughan Cosbie-Ross"
       ]
     },
     {
@@ -862,6 +871,22 @@
       "captained": 0,
       "captained_pct": 0.0,
       "benched": 0,
+      "owners": [
+        "Callum Bowness",
+        "Georg Coakley"
+      ]
+    },
+    {
+      "element": 175,
+      "web_name": "van Ewijk",
+      "team": "COV",
+      "pos": "DEF",
+      "owned": 2,
+      "owned_pct": 7.7,
+      "started": 0,
+      "captained": 0,
+      "captained_pct": 0.0,
+      "benched": 2,
       "owners": [
         "Callum Bowness",
         "Georg Coakley"
@@ -916,10 +941,10 @@
       ]
     },
     {
-      "element": 362,
-      "web_name": "Jacquet",
-      "team": "LIV",
-      "pos": "DEF",
+      "element": 591,
+      "web_name": "Enciso",
+      "team": "IPS",
+      "pos": "MID",
       "owned": 1,
       "owned_pct": 3.8,
       "started": 1,
@@ -927,7 +952,7 @@
       "captained_pct": 3.8,
       "benched": 0,
       "owners": [
-        "Jamie Mitchell"
+        "James Marshall"
       ]
     },
     {
@@ -937,25 +962,10 @@
       "pos": "DEF",
       "owned": 1,
       "owned_pct": 3.8,
-      "started": 1,
+      "started": 0,
       "captained": 0,
       "captained_pct": 0.0,
-      "benched": 0,
-      "owners": [
-        "David Bailey"
-      ]
-    },
-    {
-      "element": 345,
-      "web_name": "Tanaka",
-      "team": "LEE",
-      "pos": "MID",
-      "owned": 1,
-      "owned_pct": 3.8,
-      "started": 1,
-      "captained": 0,
-      "captained_pct": 0.0,
-      "benched": 0,
+      "benched": 1,
       "owners": [
         "David Bailey"
       ]
@@ -976,10 +986,10 @@
       ]
     },
     {
-      "element": 586,
-      "web_name": "Mendy",
-      "team": "HUL",
-      "pos": "DEF",
+      "element": 369,
+      "web_name": "Ngumoha",
+      "team": "LIV",
+      "pos": "MID",
       "owned": 1,
       "owned_pct": 3.8,
       "started": 1,
@@ -991,16 +1001,16 @@
       ]
     },
     {
-      "element": 369,
-      "web_name": "Ngumoha",
-      "team": "LIV",
-      "pos": "MID",
+      "element": 586,
+      "web_name": "Mendy",
+      "team": "HUL",
+      "pos": "DEF",
       "owned": 1,
       "owned_pct": 3.8,
-      "started": 1,
+      "started": 0,
       "captained": 0,
       "captained_pct": 0.0,
-      "benched": 0,
+      "benched": 1,
       "owners": [
         "Will Finney"
       ]
@@ -1038,36 +1048,6 @@
     {
       "element": 499,
       "web_name": "Pedro Porro",
-      "team": "TOT",
-      "pos": "DEF",
-      "owned": 1,
-      "owned_pct": 3.8,
-      "started": 1,
-      "captained": 0,
-      "captained_pct": 0.0,
-      "benched": 0,
-      "owners": [
-        "amy warden"
-      ]
-    },
-    {
-      "element": 368,
-      "web_name": "Szoboszlai",
-      "team": "LIV",
-      "pos": "MID",
-      "owned": 1,
-      "owned_pct": 3.8,
-      "started": 1,
-      "captained": 0,
-      "captained_pct": 0.0,
-      "benched": 0,
-      "owners": [
-        "amy warden"
-      ]
-    },
-    {
-      "element": 502,
-      "web_name": "Robertson",
       "team": "TOT",
       "pos": "DEF",
       "owned": 1,
@@ -1126,25 +1106,25 @@
       ]
     },
     {
-      "element": 565,
-      "web_name": "M.Sangaré",
-      "team": "BRE",
-      "pos": "MID",
-      "owned": 1,
-      "owned_pct": 3.8,
-      "started": 0,
-      "captained": 0,
-      "captained_pct": 0.0,
-      "benched": 1,
-      "owners": [
-        "Phil Johnson"
-      ]
-    },
-    {
       "element": 201,
       "web_name": "Muñoz",
       "team": "NFO",
       "pos": "DEF",
+      "owned": 1,
+      "owned_pct": 3.8,
+      "started": 1,
+      "captained": 0,
+      "captained_pct": 0.0,
+      "benched": 0,
+      "owners": [
+        "Paul Ray"
+      ]
+    },
+    {
+      "element": 156,
+      "web_name": "Neto",
+      "team": "CHE",
+      "pos": "MID",
       "owned": 1,
       "owned_pct": 3.8,
       "started": 1,
@@ -1207,10 +1187,10 @@
       "pos": "DEF",
       "owned": 1,
       "owned_pct": 3.8,
-      "started": 0,
+      "started": 1,
       "captained": 0,
       "captained_pct": 0.0,
-      "benched": 1,
+      "benched": 0,
       "owners": [
         "Dan Birkinshaw"
       ]
@@ -1261,31 +1241,16 @@
       ]
     },
     {
-      "element": 301,
-      "web_name": "Palmer",
-      "team": "IPS",
-      "pos": "GKP",
-      "owned": 1,
-      "owned_pct": 3.8,
-      "started": 0,
-      "captained": 0,
-      "captained_pct": 0.0,
-      "benched": 1,
-      "owners": [
-        "Mark Horton"
-      ]
-    },
-    {
       "element": 650,
       "web_name": "Affengruber",
       "team": "FUL",
       "pos": "DEF",
       "owned": 1,
       "owned_pct": 3.8,
-      "started": 1,
+      "started": 0,
       "captained": 0,
       "captained_pct": 0.0,
-      "benched": 0,
+      "benched": 1,
       "owners": [
         "Alan Eckett-Brown"
       ]
@@ -1387,10 +1352,10 @@
       "pos": "DEF",
       "owned": 1,
       "owned_pct": 3.8,
-      "started": 1,
+      "started": 0,
       "captained": 0,
       "captained_pct": 0.0,
-      "benched": 0,
+      "benched": 1,
       "owners": [
         "Mike Flynn"
       ]
@@ -1438,21 +1403,6 @@
       "benched": 1,
       "owners": [
         "Ali Smith"
-      ]
-    },
-    {
-      "element": 350,
-      "web_name": "A.Becker",
-      "team": "LIV",
-      "pos": "GKP",
-      "owned": 1,
-      "owned_pct": 3.8,
-      "started": 1,
-      "captained": 0,
-      "captained_pct": 0.0,
-      "benched": 0,
-      "owners": [
-        "Hayley Phelan"
       ]
     },
     {
@@ -1513,6 +1463,36 @@
       "benched": 1,
       "owners": [
         "Callum Bowness"
+      ]
+    },
+    {
+      "element": 170,
+      "web_name": "Emegha",
+      "team": "CHE",
+      "pos": "FWD",
+      "owned": 1,
+      "owned_pct": 3.8,
+      "started": 1,
+      "captained": 0,
+      "captained_pct": 0.0,
+      "benched": 0,
+      "owners": [
+        "Chris Beeden"
+      ]
+    },
+    {
+      "element": 448,
+      "web_name": "Burn",
+      "team": "NEW",
+      "pos": "DEF",
+      "owned": 1,
+      "owned_pct": 3.8,
+      "started": 0,
+      "captained": 0,
+      "captained_pct": 0.0,
+      "benched": 1,
+      "owners": [
+        "Chris Beeden"
       ]
     },
     {
