@@ -194,6 +194,21 @@
       "event_transfers": 1,
       "event_transfers_cost": 0,
       "points_on_bench": 6
+    },
+    {
+      "event": 14,
+      "points": 37,
+      "total_points": 820,
+      "rank": 4947908,
+      "rank_sort": 5001160,
+      "overall_rank": 1048434,
+      "percentile_rank": 45,
+      "overall_rank_percentage": "9",
+      "bank": 26,
+      "value": 1013,
+      "event_transfers": 1,
+      "event_transfers_cost": 0,
+      "points_on_bench": 0
     }
   ],
   "past": [
@@ -226,6 +241,11 @@
       "name": "3xc",
       "time": "2026-11-20T16:10:21.892947Z",
       "event": 11
+    },
+    {
+      "name": "bboost",
+      "time": "2026-12-04T20:52:55.637991Z",
+      "event": 14
     }
   ]
 }
