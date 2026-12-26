@@ -1,8 +1,8 @@
 {
   "season": "2627",
-  "current_gw": 16,
-  "finished": true,
-  "updated_at": "2026-12-25T15:00:05.996613+00:00",
+  "current_gw": 17,
+  "finished": false,
+  "updated_at": "2026-12-26T15:00:10.359603+00:00",
   "league": {
     "id": 35621,
     "name": "Biddenham Fantasy League"
@@ -13,14 +13,14 @@
       "manager": "Will Finney",
       "team": "0v3rf1tt3d.h5",
       "rank": 1,
-      "last_rank": 5,
-      "rank_movement": 4,
-      "official_total": 1038,
-      "gw_chip": "3xc",
+      "last_rank": 1,
+      "rank_movement": 0,
+      "official_total": 1047,
+      "gw_chip": null,
       "gross_points": 1045,
       "hits": 0,
       "total": 1045,
-      "gw_points": 129,
+      "gw_points": 0,
       "gw_hits": 0,
       "chips_used": [
         "bboost",
@@ -172,6 +172,15 @@
           "total": 1045,
           "bench": 8,
           "overall_rank": 132214
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 1045,
+          "bench": 0,
+          "overall_rank": 132214
         }
       ]
     },
@@ -182,12 +191,12 @@
       "rank": 2,
       "last_rank": 2,
       "rank_movement": 0,
-      "official_total": 1026,
-      "gw_chip": "3xc",
+      "official_total": 1030,
+      "gw_chip": null,
       "gross_points": 1027,
       "hits": 0,
       "total": 1027,
-      "gw_points": 94,
+      "gw_points": 0,
       "gw_hits": 0,
       "chips_used": [
         "bboost",
@@ -338,6 +347,15 @@
           "total": 1027,
           "bench": 8,
           "overall_rank": 266289
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 1027,
+          "bench": 0,
+          "overall_rank": 266289
         }
       ]
     },
@@ -346,14 +364,14 @@
       "manager": "Louis Grimoldby",
       "team": "Grim FC",
       "rank": 3,
-      "last_rank": 1,
-      "rank_movement": -2,
-      "official_total": 1011,
+      "last_rank": 4,
+      "rank_movement": 1,
+      "official_total": 1028,
       "gw_chip": null,
       "gross_points": 1016,
       "hits": 0,
       "total": 1016,
-      "gw_points": 76,
+      "gw_points": 0,
       "gw_hits": 0,
       "chips_used": [
         "bboost",
@@ -504,6 +522,15 @@
           "total": 1016,
           "bench": 23,
           "overall_rank": 383067
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 1016,
+          "bench": 0,
+          "overall_rank": 383067
         }
       ]
     },
@@ -514,12 +541,12 @@
       "rank": 4,
       "last_rank": 3,
       "rank_movement": -1,
-      "official_total": 1004,
+      "official_total": 1022,
       "gw_chip": null,
       "gross_points": 1017,
       "hits": 0,
       "total": 1017,
-      "gw_points": 92,
+      "gw_points": 0,
       "gw_hits": 0,
       "chips_used": [
         "bboost",
@@ -670,6 +697,15 @@
           "total": 1017,
           "bench": 21,
           "overall_rank": 374283
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 1017,
+          "bench": 0,
+          "overall_rank": 374283
         }
       ]
     },
@@ -678,14 +714,14 @@
       "manager": "olly barnes",
       "team": "Grasshoppers",
       "rank": 5,
-      "last_rank": 4,
-      "rank_movement": -1,
-      "official_total": 981,
+      "last_rank": 5,
+      "rank_movement": 0,
+      "official_total": 994,
       "gw_chip": null,
       "gross_points": 985,
       "hits": 0,
       "total": 985,
-      "gw_points": 67,
+      "gw_points": 0,
       "gw_hits": 0,
       "chips_used": [
         "bboost",
@@ -836,6 +872,15 @@
           "total": 985,
           "bench": 15,
           "overall_rank": 885584
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 985,
+          "bench": 0,
+          "overall_rank": 885584
         }
       ]
     },
@@ -846,12 +891,12 @@
       "rank": 6,
       "last_rank": 6,
       "rank_movement": 0,
-      "official_total": 979,
+      "official_total": 981,
       "gw_chip": null,
       "gross_points": 981,
       "hits": 0,
       "total": 981,
-      "gw_points": 70,
+      "gw_points": 0,
       "gw_hits": 0,
       "chips_used": [
         "freehit",
@@ -1002,6 +1047,537 @@
           "total": 981,
           "bench": 20,
           "overall_rank": 966123
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 981,
+          "bench": 0,
+          "overall_rank": 966123
+        }
+      ]
+    },
+    {
+      "entry": 6088630,
+      "manager": "Tim Chodha",
+      "team": "Hakuna Juan Mata",
+      "rank": 7,
+      "last_rank": 8,
+      "rank_movement": 1,
+      "official_total": 964,
+      "gw_chip": null,
+      "gross_points": 955,
+      "hits": 0,
+      "total": 955,
+      "gw_points": 0,
+      "gw_hits": 0,
+      "chips_used": [
+        "3xc",
+        "wildcard"
+      ],
+      "history": [
+        {
+          "gw": 1,
+          "points": 53,
+          "hits": 0,
+          "net": 53,
+          "total": 53,
+          "bench": 11,
+          "overall_rank": 3482299
+        },
+        {
+          "gw": 2,
+          "points": 103,
+          "hits": 0,
+          "net": 103,
+          "total": 156,
+          "bench": 9,
+          "overall_rank": 1383722
+        },
+        {
+          "gw": 3,
+          "points": 54,
+          "hits": 0,
+          "net": 54,
+          "total": 210,
+          "bench": 8,
+          "overall_rank": 1341247
+        },
+        {
+          "gw": 4,
+          "points": 96,
+          "hits": 0,
+          "net": 96,
+          "total": 306,
+          "bench": 3,
+          "overall_rank": 503577
+        },
+        {
+          "gw": 5,
+          "points": 52,
+          "hits": 0,
+          "net": 52,
+          "total": 358,
+          "bench": 9,
+          "overall_rank": 446817
+        },
+        {
+          "gw": 6,
+          "points": 75,
+          "hits": 0,
+          "net": 75,
+          "total": 433,
+          "bench": 6,
+          "overall_rank": 324316
+        },
+        {
+          "gw": 7,
+          "points": 68,
+          "hits": 0,
+          "net": 68,
+          "total": 501,
+          "bench": 6,
+          "overall_rank": 377393
+        },
+        {
+          "gw": 8,
+          "points": 35,
+          "hits": 0,
+          "net": 35,
+          "total": 536,
+          "bench": 15,
+          "overall_rank": 687089
+        },
+        {
+          "gw": 9,
+          "points": 48,
+          "hits": 0,
+          "net": 48,
+          "total": 584,
+          "bench": 24,
+          "overall_rank": 949820
+        },
+        {
+          "gw": 10,
+          "points": 60,
+          "hits": 0,
+          "net": 60,
+          "total": 644,
+          "bench": 21,
+          "overall_rank": 1029509
+        },
+        {
+          "gw": 11,
+          "points": 33,
+          "hits": 0,
+          "net": 33,
+          "total": 677,
+          "bench": 3,
+          "overall_rank": 1143023
+        },
+        {
+          "gw": 12,
+          "points": 65,
+          "hits": 0,
+          "net": 65,
+          "total": 742,
+          "bench": 5,
+          "overall_rank": 769915
+        },
+        {
+          "gw": 13,
+          "points": 44,
+          "hits": 0,
+          "net": 44,
+          "total": 786,
+          "bench": 10,
+          "overall_rank": 890848
+        },
+        {
+          "gw": 14,
+          "points": 43,
+          "hits": 0,
+          "net": 43,
+          "total": 829,
+          "bench": 16,
+          "overall_rank": 1039146
+        },
+        {
+          "gw": 15,
+          "points": 71,
+          "hits": 0,
+          "net": 71,
+          "total": 900,
+          "bench": 5,
+          "overall_rank": 875506
+        },
+        {
+          "gw": 16,
+          "points": 55,
+          "hits": 0,
+          "net": 55,
+          "total": 955,
+          "bench": 25,
+          "overall_rank": 1625070
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 955,
+          "bench": 0,
+          "overall_rank": 1625070
+        }
+      ]
+    },
+    {
+      "entry": 2379371,
+      "manager": "Paul Alexis",
+      "team": "...After Review",
+      "rank": 8,
+      "last_rank": 10,
+      "rank_movement": 2,
+      "official_total": 963,
+      "gw_chip": null,
+      "gross_points": 960,
+      "hits": 8,
+      "total": 952,
+      "gw_points": 0,
+      "gw_hits": 0,
+      "chips_used": [
+        "wildcard",
+        "bboost"
+      ],
+      "history": [
+        {
+          "gw": 1,
+          "points": 51,
+          "hits": 0,
+          "net": 51,
+          "total": 51,
+          "bench": 0,
+          "overall_rank": 4087187
+        },
+        {
+          "gw": 2,
+          "points": 56,
+          "hits": 4,
+          "net": 52,
+          "total": 103,
+          "bench": 0,
+          "overall_rank": 7839785
+        },
+        {
+          "gw": 3,
+          "points": 51,
+          "hits": 0,
+          "net": 51,
+          "total": 154,
+          "bench": 5,
+          "overall_rank": 7614210
+        },
+        {
+          "gw": 4,
+          "points": 76,
+          "hits": 0,
+          "net": 76,
+          "total": 230,
+          "bench": 8,
+          "overall_rank": 6522610
+        },
+        {
+          "gw": 5,
+          "points": 56,
+          "hits": 0,
+          "net": 56,
+          "total": 286,
+          "bench": 7,
+          "overall_rank": 5761565
+        },
+        {
+          "gw": 6,
+          "points": 69,
+          "hits": 4,
+          "net": 65,
+          "total": 351,
+          "bench": 4,
+          "overall_rank": 5113638
+        },
+        {
+          "gw": 7,
+          "points": 84,
+          "hits": 0,
+          "net": 84,
+          "total": 435,
+          "bench": 11,
+          "overall_rank": 3448512
+        },
+        {
+          "gw": 8,
+          "points": 66,
+          "hits": 0,
+          "net": 66,
+          "total": 501,
+          "bench": 12,
+          "overall_rank": 2251219
+        },
+        {
+          "gw": 9,
+          "points": 59,
+          "hits": 0,
+          "net": 59,
+          "total": 560,
+          "bench": 10,
+          "overall_rank": 1905678
+        },
+        {
+          "gw": 10,
+          "points": 67,
+          "hits": 0,
+          "net": 67,
+          "total": 627,
+          "bench": 9,
+          "overall_rank": 1635253
+        },
+        {
+          "gw": 11,
+          "points": 41,
+          "hits": 0,
+          "net": 41,
+          "total": 668,
+          "bench": 13,
+          "overall_rank": 1471565
+        },
+        {
+          "gw": 12,
+          "points": 42,
+          "hits": 0,
+          "net": 42,
+          "total": 710,
+          "bench": 12,
+          "overall_rank": 1783857
+        },
+        {
+          "gw": 13,
+          "points": 46,
+          "hits": 0,
+          "net": 46,
+          "total": 756,
+          "bench": 5,
+          "overall_rank": 1849773
+        },
+        {
+          "gw": 14,
+          "points": 48,
+          "hits": 0,
+          "net": 48,
+          "total": 804,
+          "bench": 0,
+          "overall_rank": 1845443
+        },
+        {
+          "gw": 15,
+          "points": 65,
+          "hits": 0,
+          "net": 65,
+          "total": 869,
+          "bench": 14,
+          "overall_rank": 1765514
+        },
+        {
+          "gw": 16,
+          "points": 83,
+          "hits": 0,
+          "net": 83,
+          "total": 952,
+          "bench": 13,
+          "overall_rank": 1732379
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 952,
+          "bench": 0,
+          "overall_rank": 1732379
+        }
+      ]
+    },
+    {
+      "entry": 572960,
+      "manager": "George Foy",
+      "team": "Foy's Boys",
+      "rank": 9,
+      "last_rank": 7,
+      "rank_movement": -2,
+      "official_total": 957,
+      "gw_chip": null,
+      "gross_points": 957,
+      "hits": 0,
+      "total": 957,
+      "gw_points": 0,
+      "gw_hits": 0,
+      "chips_used": [
+        "bboost",
+        "3xc"
+      ],
+      "history": [
+        {
+          "gw": 1,
+          "points": 38,
+          "hits": 0,
+          "net": 38,
+          "total": 38,
+          "bench": 7,
+          "overall_rank": 7485068
+        },
+        {
+          "gw": 2,
+          "points": 62,
+          "hits": 0,
+          "net": 62,
+          "total": 100,
+          "bench": 1,
+          "overall_rank": 8006882
+        },
+        {
+          "gw": 3,
+          "points": 76,
+          "hits": 0,
+          "net": 76,
+          "total": 176,
+          "bench": 0,
+          "overall_rank": 5391792
+        },
+        {
+          "gw": 4,
+          "points": 83,
+          "hits": 0,
+          "net": 83,
+          "total": 259,
+          "bench": 3,
+          "overall_rank": 3840336
+        },
+        {
+          "gw": 5,
+          "points": 65,
+          "hits": 0,
+          "net": 65,
+          "total": 324,
+          "bench": 2,
+          "overall_rank": 2333176
+        },
+        {
+          "gw": 6,
+          "points": 58,
+          "hits": 0,
+          "net": 58,
+          "total": 382,
+          "bench": 0,
+          "overall_rank": 2730030
+        },
+        {
+          "gw": 7,
+          "points": 75,
+          "hits": 0,
+          "net": 75,
+          "total": 457,
+          "bench": 1,
+          "overall_rank": 2098389
+        },
+        {
+          "gw": 8,
+          "points": 69,
+          "hits": 0,
+          "net": 69,
+          "total": 526,
+          "bench": 0,
+          "overall_rank": 1048336
+        },
+        {
+          "gw": 9,
+          "points": 58,
+          "hits": 0,
+          "net": 58,
+          "total": 584,
+          "bench": 6,
+          "overall_rank": 965120
+        },
+        {
+          "gw": 10,
+          "points": 49,
+          "hits": 0,
+          "net": 49,
+          "total": 633,
+          "bench": 13,
+          "overall_rank": 1402476
+        },
+        {
+          "gw": 11,
+          "points": 28,
+          "hits": 0,
+          "net": 28,
+          "total": 661,
+          "bench": 17,
+          "overall_rank": 1712153
+        },
+        {
+          "gw": 12,
+          "points": 64,
+          "hits": 0,
+          "net": 64,
+          "total": 725,
+          "bench": 6,
+          "overall_rank": 1243688
+        },
+        {
+          "gw": 13,
+          "points": 61,
+          "hits": 0,
+          "net": 61,
+          "total": 786,
+          "bench": 6,
+          "overall_rank": 893791
+        },
+        {
+          "gw": 14,
+          "points": 37,
+          "hits": 0,
+          "net": 37,
+          "total": 823,
+          "bench": 4,
+          "overall_rank": 1205802
+        },
+        {
+          "gw": 15,
+          "points": 53,
+          "hits": 0,
+          "net": 53,
+          "total": 876,
+          "bench": 6,
+          "overall_rank": 1536947
+        },
+        {
+          "gw": 16,
+          "points": 81,
+          "hits": 0,
+          "net": 81,
+          "total": 957,
+          "bench": 3,
+          "overall_rank": 1575975
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 957,
+          "bench": 0,
+          "overall_rank": 1575975
         }
       ]
     },
@@ -1009,15 +1585,15 @@
       "entry": 1336741,
       "manager": "David Tonks",
       "team": "Net six and chill",
-      "rank": 7,
-      "last_rank": 10,
-      "rank_movement": 3,
+      "rank": 10,
+      "last_rank": 9,
+      "rank_movement": -1,
       "official_total": 955,
-      "gw_chip": "freehit",
+      "gw_chip": null,
       "gross_points": 959,
       "hits": 4,
       "total": 955,
-      "gw_points": 91,
+      "gw_points": 0,
       "gw_hits": 0,
       "chips_used": [
         "wildcard",
@@ -1168,832 +1744,15 @@
           "total": 955,
           "bench": 18,
           "overall_rank": 1628762
-        }
-      ]
-    },
-    {
-      "entry": 572960,
-      "manager": "George Foy",
-      "team": "Foy's Boys",
-      "rank": 8,
-      "last_rank": 8,
-      "rank_movement": 0,
-      "official_total": 955,
-      "gw_chip": null,
-      "gross_points": 957,
-      "hits": 0,
-      "total": 957,
-      "gw_points": 81,
-      "gw_hits": 0,
-      "chips_used": [
-        "bboost",
-        "3xc"
-      ],
-      "history": [
-        {
-          "gw": 1,
-          "points": 38,
-          "hits": 0,
-          "net": 38,
-          "total": 38,
-          "bench": 7,
-          "overall_rank": 7485068
         },
         {
-          "gw": 2,
-          "points": 62,
+          "gw": 17,
+          "points": 0,
           "hits": 0,
-          "net": 62,
-          "total": 100,
-          "bench": 1,
-          "overall_rank": 8006882
-        },
-        {
-          "gw": 3,
-          "points": 76,
-          "hits": 0,
-          "net": 76,
-          "total": 176,
-          "bench": 0,
-          "overall_rank": 5391792
-        },
-        {
-          "gw": 4,
-          "points": 83,
-          "hits": 0,
-          "net": 83,
-          "total": 259,
-          "bench": 3,
-          "overall_rank": 3840336
-        },
-        {
-          "gw": 5,
-          "points": 65,
-          "hits": 0,
-          "net": 65,
-          "total": 324,
-          "bench": 2,
-          "overall_rank": 2333176
-        },
-        {
-          "gw": 6,
-          "points": 58,
-          "hits": 0,
-          "net": 58,
-          "total": 382,
-          "bench": 0,
-          "overall_rank": 2730030
-        },
-        {
-          "gw": 7,
-          "points": 75,
-          "hits": 0,
-          "net": 75,
-          "total": 457,
-          "bench": 1,
-          "overall_rank": 2098389
-        },
-        {
-          "gw": 8,
-          "points": 69,
-          "hits": 0,
-          "net": 69,
-          "total": 526,
-          "bench": 0,
-          "overall_rank": 1048336
-        },
-        {
-          "gw": 9,
-          "points": 58,
-          "hits": 0,
-          "net": 58,
-          "total": 584,
-          "bench": 6,
-          "overall_rank": 965120
-        },
-        {
-          "gw": 10,
-          "points": 49,
-          "hits": 0,
-          "net": 49,
-          "total": 633,
-          "bench": 13,
-          "overall_rank": 1402476
-        },
-        {
-          "gw": 11,
-          "points": 28,
-          "hits": 0,
-          "net": 28,
-          "total": 661,
-          "bench": 17,
-          "overall_rank": 1712153
-        },
-        {
-          "gw": 12,
-          "points": 64,
-          "hits": 0,
-          "net": 64,
-          "total": 725,
-          "bench": 6,
-          "overall_rank": 1243688
-        },
-        {
-          "gw": 13,
-          "points": 61,
-          "hits": 0,
-          "net": 61,
-          "total": 786,
-          "bench": 6,
-          "overall_rank": 893791
-        },
-        {
-          "gw": 14,
-          "points": 37,
-          "hits": 0,
-          "net": 37,
-          "total": 823,
-          "bench": 4,
-          "overall_rank": 1205802
-        },
-        {
-          "gw": 15,
-          "points": 53,
-          "hits": 0,
-          "net": 53,
-          "total": 876,
-          "bench": 6,
-          "overall_rank": 1536947
-        },
-        {
-          "gw": 16,
-          "points": 81,
-          "hits": 0,
-          "net": 81,
-          "total": 957,
-          "bench": 3,
-          "overall_rank": 1575975
-        }
-      ]
-    },
-    {
-      "entry": 6088630,
-      "manager": "Tim Chodha",
-      "team": "Hakuna Juan Mata",
-      "rank": 9,
-      "last_rank": 7,
-      "rank_movement": -2,
-      "official_total": 952,
-      "gw_chip": null,
-      "gross_points": 955,
-      "hits": 0,
-      "total": 955,
-      "gw_points": 55,
-      "gw_hits": 0,
-      "chips_used": [
-        "3xc",
-        "wildcard"
-      ],
-      "history": [
-        {
-          "gw": 1,
-          "points": 53,
-          "hits": 0,
-          "net": 53,
-          "total": 53,
-          "bench": 11,
-          "overall_rank": 3482299
-        },
-        {
-          "gw": 2,
-          "points": 103,
-          "hits": 0,
-          "net": 103,
-          "total": 156,
-          "bench": 9,
-          "overall_rank": 1383722
-        },
-        {
-          "gw": 3,
-          "points": 54,
-          "hits": 0,
-          "net": 54,
-          "total": 210,
-          "bench": 8,
-          "overall_rank": 1341247
-        },
-        {
-          "gw": 4,
-          "points": 96,
-          "hits": 0,
-          "net": 96,
-          "total": 306,
-          "bench": 3,
-          "overall_rank": 503577
-        },
-        {
-          "gw": 5,
-          "points": 52,
-          "hits": 0,
-          "net": 52,
-          "total": 358,
-          "bench": 9,
-          "overall_rank": 446817
-        },
-        {
-          "gw": 6,
-          "points": 75,
-          "hits": 0,
-          "net": 75,
-          "total": 433,
-          "bench": 6,
-          "overall_rank": 324316
-        },
-        {
-          "gw": 7,
-          "points": 68,
-          "hits": 0,
-          "net": 68,
-          "total": 501,
-          "bench": 6,
-          "overall_rank": 377393
-        },
-        {
-          "gw": 8,
-          "points": 35,
-          "hits": 0,
-          "net": 35,
-          "total": 536,
-          "bench": 15,
-          "overall_rank": 687089
-        },
-        {
-          "gw": 9,
-          "points": 48,
-          "hits": 0,
-          "net": 48,
-          "total": 584,
-          "bench": 24,
-          "overall_rank": 949820
-        },
-        {
-          "gw": 10,
-          "points": 60,
-          "hits": 0,
-          "net": 60,
-          "total": 644,
-          "bench": 21,
-          "overall_rank": 1029509
-        },
-        {
-          "gw": 11,
-          "points": 33,
-          "hits": 0,
-          "net": 33,
-          "total": 677,
-          "bench": 3,
-          "overall_rank": 1143023
-        },
-        {
-          "gw": 12,
-          "points": 65,
-          "hits": 0,
-          "net": 65,
-          "total": 742,
-          "bench": 5,
-          "overall_rank": 769915
-        },
-        {
-          "gw": 13,
-          "points": 44,
-          "hits": 0,
-          "net": 44,
-          "total": 786,
-          "bench": 10,
-          "overall_rank": 890848
-        },
-        {
-          "gw": 14,
-          "points": 43,
-          "hits": 0,
-          "net": 43,
-          "total": 829,
-          "bench": 16,
-          "overall_rank": 1039146
-        },
-        {
-          "gw": 15,
-          "points": 71,
-          "hits": 0,
-          "net": 71,
-          "total": 900,
-          "bench": 5,
-          "overall_rank": 875506
-        },
-        {
-          "gw": 16,
-          "points": 55,
-          "hits": 0,
-          "net": 55,
+          "net": 0,
           "total": 955,
-          "bench": 25,
-          "overall_rank": 1625070
-        }
-      ]
-    },
-    {
-      "entry": 2379371,
-      "manager": "Paul Alexis",
-      "team": "...After Review",
-      "rank": 10,
-      "last_rank": 9,
-      "rank_movement": -1,
-      "official_total": 948,
-      "gw_chip": null,
-      "gross_points": 960,
-      "hits": 8,
-      "total": 952,
-      "gw_points": 83,
-      "gw_hits": 0,
-      "chips_used": [
-        "wildcard",
-        "bboost"
-      ],
-      "history": [
-        {
-          "gw": 1,
-          "points": 51,
-          "hits": 0,
-          "net": 51,
-          "total": 51,
           "bench": 0,
-          "overall_rank": 4087187
-        },
-        {
-          "gw": 2,
-          "points": 56,
-          "hits": 4,
-          "net": 52,
-          "total": 103,
-          "bench": 0,
-          "overall_rank": 7839785
-        },
-        {
-          "gw": 3,
-          "points": 51,
-          "hits": 0,
-          "net": 51,
-          "total": 154,
-          "bench": 5,
-          "overall_rank": 7614210
-        },
-        {
-          "gw": 4,
-          "points": 76,
-          "hits": 0,
-          "net": 76,
-          "total": 230,
-          "bench": 8,
-          "overall_rank": 6522610
-        },
-        {
-          "gw": 5,
-          "points": 56,
-          "hits": 0,
-          "net": 56,
-          "total": 286,
-          "bench": 7,
-          "overall_rank": 5761565
-        },
-        {
-          "gw": 6,
-          "points": 69,
-          "hits": 4,
-          "net": 65,
-          "total": 351,
-          "bench": 4,
-          "overall_rank": 5113638
-        },
-        {
-          "gw": 7,
-          "points": 84,
-          "hits": 0,
-          "net": 84,
-          "total": 435,
-          "bench": 11,
-          "overall_rank": 3448512
-        },
-        {
-          "gw": 8,
-          "points": 66,
-          "hits": 0,
-          "net": 66,
-          "total": 501,
-          "bench": 12,
-          "overall_rank": 2251219
-        },
-        {
-          "gw": 9,
-          "points": 59,
-          "hits": 0,
-          "net": 59,
-          "total": 560,
-          "bench": 10,
-          "overall_rank": 1905678
-        },
-        {
-          "gw": 10,
-          "points": 67,
-          "hits": 0,
-          "net": 67,
-          "total": 627,
-          "bench": 9,
-          "overall_rank": 1635253
-        },
-        {
-          "gw": 11,
-          "points": 41,
-          "hits": 0,
-          "net": 41,
-          "total": 668,
-          "bench": 13,
-          "overall_rank": 1471565
-        },
-        {
-          "gw": 12,
-          "points": 42,
-          "hits": 0,
-          "net": 42,
-          "total": 710,
-          "bench": 12,
-          "overall_rank": 1783857
-        },
-        {
-          "gw": 13,
-          "points": 46,
-          "hits": 0,
-          "net": 46,
-          "total": 756,
-          "bench": 5,
-          "overall_rank": 1849773
-        },
-        {
-          "gw": 14,
-          "points": 48,
-          "hits": 0,
-          "net": 48,
-          "total": 804,
-          "bench": 0,
-          "overall_rank": 1845443
-        },
-        {
-          "gw": 15,
-          "points": 65,
-          "hits": 0,
-          "net": 65,
-          "total": 869,
-          "bench": 14,
-          "overall_rank": 1765514
-        },
-        {
-          "gw": 16,
-          "points": 83,
-          "hits": 0,
-          "net": 83,
-          "total": 952,
-          "bench": 13,
-          "overall_rank": 1732379
-        }
-      ]
-    },
-    {
-      "entry": 3682024,
-      "manager": "Cathy Eckett-Brown",
-      "team": "Eccles FC",
-      "rank": 11,
-      "last_rank": 13,
-      "rank_movement": 2,
-      "official_total": 927,
-      "gw_chip": "3xc",
-      "gross_points": 930,
-      "hits": 0,
-      "total": 930,
-      "gw_points": 87,
-      "gw_hits": 0,
-      "chips_used": [
-        "freehit",
-        "3xc"
-      ],
-      "history": [
-        {
-          "gw": 1,
-          "points": 39,
-          "hits": 0,
-          "net": 39,
-          "total": 39,
-          "bench": 17,
-          "overall_rank": 7295417
-        },
-        {
-          "gw": 2,
-          "points": 101,
-          "hits": 0,
-          "net": 101,
-          "total": 140,
-          "bench": 19,
-          "overall_rank": 3210492
-        },
-        {
-          "gw": 3,
-          "points": 50,
-          "hits": 0,
-          "net": 50,
-          "total": 190,
-          "bench": 7,
-          "overall_rank": 3557120
-        },
-        {
-          "gw": 4,
-          "points": 55,
-          "hits": 0,
-          "net": 55,
-          "total": 245,
-          "bench": 11,
-          "overall_rank": 5163773
-        },
-        {
-          "gw": 5,
-          "points": 50,
-          "hits": 0,
-          "net": 50,
-          "total": 295,
-          "bench": 9,
-          "overall_rank": 4925389
-        },
-        {
-          "gw": 6,
-          "points": 53,
-          "hits": 0,
-          "net": 53,
-          "total": 348,
-          "bench": 6,
-          "overall_rank": 5293936
-        },
-        {
-          "gw": 7,
-          "points": 59,
-          "hits": 0,
-          "net": 59,
-          "total": 407,
-          "bench": 3,
-          "overall_rank": 5264857
-        },
-        {
-          "gw": 8,
-          "points": 58,
-          "hits": 0,
-          "net": 58,
-          "total": 465,
-          "bench": 0,
-          "overall_rank": 4464767
-        },
-        {
-          "gw": 9,
-          "points": 58,
-          "hits": 0,
-          "net": 58,
-          "total": 523,
-          "bench": 9,
-          "overall_rank": 3865778
-        },
-        {
-          "gw": 10,
-          "points": 66,
-          "hits": 0,
-          "net": 66,
-          "total": 589,
-          "bench": 13,
-          "overall_rank": 3375671
-        },
-        {
-          "gw": 11,
-          "points": 39,
-          "hits": 0,
-          "net": 39,
-          "total": 628,
-          "bench": 6,
-          "overall_rank": 3210419
-        },
-        {
-          "gw": 12,
-          "points": 59,
-          "hits": 0,
-          "net": 59,
-          "total": 687,
-          "bench": 4,
-          "overall_rank": 2740624
-        },
-        {
-          "gw": 13,
-          "points": 49,
-          "hits": 0,
-          "net": 49,
-          "total": 736,
-          "bench": 0,
-          "overall_rank": 2639702
-        },
-        {
-          "gw": 14,
-          "points": 44,
-          "hits": 0,
-          "net": 44,
-          "total": 780,
-          "bench": 4,
-          "overall_rank": 2800561
-        },
-        {
-          "gw": 15,
-          "points": 63,
-          "hits": 0,
-          "net": 63,
-          "total": 843,
-          "bench": 3,
-          "overall_rank": 2737898
-        },
-        {
-          "gw": 16,
-          "points": 87,
-          "hits": 0,
-          "net": 87,
-          "total": 930,
-          "bench": 13,
-          "overall_rank": 2427690
-        }
-      ]
-    },
-    {
-      "entry": 171719,
-      "manager": "Mike Flynn",
-      "team": "Bob Z's Drop Dodgers",
-      "rank": 12,
-      "last_rank": 12,
-      "rank_movement": 0,
-      "official_total": 925,
-      "gw_chip": null,
-      "gross_points": 938,
-      "hits": 4,
-      "total": 934,
-      "gw_points": 81,
-      "gw_hits": 0,
-      "chips_used": [
-        "3xc",
-        "freehit",
-        "wildcard"
-      ],
-      "history": [
-        {
-          "gw": 1,
-          "points": 38,
-          "hits": 0,
-          "net": 38,
-          "total": 38,
-          "bench": 2,
-          "overall_rank": 7485068
-        },
-        {
-          "gw": 2,
-          "points": 96,
-          "hits": 0,
-          "net": 96,
-          "total": 134,
-          "bench": 1,
-          "overall_rank": 4117061
-        },
-        {
-          "gw": 3,
-          "points": 71,
-          "hits": 0,
-          "net": 71,
-          "total": 205,
-          "bench": 5,
-          "overall_rank": 1805607
-        },
-        {
-          "gw": 4,
-          "points": 82,
-          "hits": 0,
-          "net": 82,
-          "total": 287,
-          "bench": 7,
-          "overall_rank": 1454432
-        },
-        {
-          "gw": 5,
-          "points": 62,
-          "hits": 0,
-          "net": 62,
-          "total": 349,
-          "bench": 2,
-          "overall_rank": 777011
-        },
-        {
-          "gw": 6,
-          "points": 71,
-          "hits": 0,
-          "net": 71,
-          "total": 420,
-          "bench": 8,
-          "overall_rank": 673986
-        },
-        {
-          "gw": 7,
-          "points": 59,
-          "hits": 0,
-          "net": 59,
-          "total": 479,
-          "bench": 4,
-          "overall_rank": 1036122
-        },
-        {
-          "gw": 8,
-          "points": 31,
-          "hits": 0,
-          "net": 31,
-          "total": 510,
-          "bench": 11,
-          "overall_rank": 1739587
-        },
-        {
-          "gw": 9,
-          "points": 46,
-          "hits": 0,
-          "net": 46,
-          "total": 556,
-          "bench": 11,
-          "overall_rank": 2064573
-        },
-        {
-          "gw": 10,
-          "points": 55,
-          "hits": 0,
-          "net": 55,
-          "total": 611,
-          "bench": 8,
-          "overall_rank": 2294138
-        },
-        {
-          "gw": 11,
-          "points": 38,
-          "hits": 0,
-          "net": 38,
-          "total": 649,
-          "bench": 4,
-          "overall_rank": 2212849
-        },
-        {
-          "gw": 12,
-          "points": 36,
-          "hits": 0,
-          "net": 36,
-          "total": 685,
-          "bench": 16,
-          "overall_rank": 2825802
-        },
-        {
-          "gw": 13,
-          "points": 49,
-          "hits": 0,
-          "net": 49,
-          "total": 734,
-          "bench": 3,
-          "overall_rank": 2726703
-        },
-        {
-          "gw": 14,
-          "points": 41,
-          "hits": 4,
-          "net": 37,
-          "total": 771,
-          "bench": 9,
-          "overall_rank": 3215769
-        },
-        {
-          "gw": 15,
-          "points": 82,
-          "hits": 0,
-          "net": 82,
-          "total": 853,
-          "bench": 10,
-          "overall_rank": 2346161
-        },
-        {
-          "gw": 16,
-          "points": 81,
-          "hits": 0,
-          "net": 81,
-          "total": 934,
-          "bench": 21,
-          "overall_rank": 2295156
+          "overall_rank": 1628762
         }
       ]
     },
@@ -2001,15 +1760,15 @@
       "entry": 8417919,
       "manager": "James Marshall",
       "team": "Vodka and BarCOLA",
-      "rank": 13,
-      "last_rank": 14,
-      "rank_movement": 1,
-      "official_total": 922,
-      "gw_chip": "wildcard",
+      "rank": 11,
+      "last_rank": 11,
+      "rank_movement": 0,
+      "official_total": 944,
+      "gw_chip": null,
       "gross_points": 942,
       "hits": 0,
       "total": 942,
-      "gw_points": 99,
+      "gw_points": 0,
       "gw_hits": 0,
       "chips_used": [
         "bboost",
@@ -2161,6 +1920,714 @@
           "total": 942,
           "bench": 3,
           "overall_rank": 2031336
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 942,
+          "bench": 0,
+          "overall_rank": 2031336
+        }
+      ]
+    },
+    {
+      "entry": 171719,
+      "manager": "Mike Flynn",
+      "team": "Bob Z's Drop Dodgers",
+      "rank": 12,
+      "last_rank": 12,
+      "rank_movement": 0,
+      "official_total": 943,
+      "gw_chip": "bboost",
+      "gross_points": 938,
+      "hits": 4,
+      "total": 934,
+      "gw_points": 0,
+      "gw_hits": 0,
+      "chips_used": [
+        "3xc",
+        "freehit",
+        "wildcard",
+        "bboost"
+      ],
+      "history": [
+        {
+          "gw": 1,
+          "points": 38,
+          "hits": 0,
+          "net": 38,
+          "total": 38,
+          "bench": 2,
+          "overall_rank": 7485068
+        },
+        {
+          "gw": 2,
+          "points": 96,
+          "hits": 0,
+          "net": 96,
+          "total": 134,
+          "bench": 1,
+          "overall_rank": 4117061
+        },
+        {
+          "gw": 3,
+          "points": 71,
+          "hits": 0,
+          "net": 71,
+          "total": 205,
+          "bench": 5,
+          "overall_rank": 1805607
+        },
+        {
+          "gw": 4,
+          "points": 82,
+          "hits": 0,
+          "net": 82,
+          "total": 287,
+          "bench": 7,
+          "overall_rank": 1454432
+        },
+        {
+          "gw": 5,
+          "points": 62,
+          "hits": 0,
+          "net": 62,
+          "total": 349,
+          "bench": 2,
+          "overall_rank": 777011
+        },
+        {
+          "gw": 6,
+          "points": 71,
+          "hits": 0,
+          "net": 71,
+          "total": 420,
+          "bench": 8,
+          "overall_rank": 673986
+        },
+        {
+          "gw": 7,
+          "points": 59,
+          "hits": 0,
+          "net": 59,
+          "total": 479,
+          "bench": 4,
+          "overall_rank": 1036122
+        },
+        {
+          "gw": 8,
+          "points": 31,
+          "hits": 0,
+          "net": 31,
+          "total": 510,
+          "bench": 11,
+          "overall_rank": 1739587
+        },
+        {
+          "gw": 9,
+          "points": 46,
+          "hits": 0,
+          "net": 46,
+          "total": 556,
+          "bench": 11,
+          "overall_rank": 2064573
+        },
+        {
+          "gw": 10,
+          "points": 55,
+          "hits": 0,
+          "net": 55,
+          "total": 611,
+          "bench": 8,
+          "overall_rank": 2294138
+        },
+        {
+          "gw": 11,
+          "points": 38,
+          "hits": 0,
+          "net": 38,
+          "total": 649,
+          "bench": 4,
+          "overall_rank": 2212849
+        },
+        {
+          "gw": 12,
+          "points": 36,
+          "hits": 0,
+          "net": 36,
+          "total": 685,
+          "bench": 16,
+          "overall_rank": 2825802
+        },
+        {
+          "gw": 13,
+          "points": 49,
+          "hits": 0,
+          "net": 49,
+          "total": 734,
+          "bench": 3,
+          "overall_rank": 2726703
+        },
+        {
+          "gw": 14,
+          "points": 41,
+          "hits": 4,
+          "net": 37,
+          "total": 771,
+          "bench": 9,
+          "overall_rank": 3215769
+        },
+        {
+          "gw": 15,
+          "points": 82,
+          "hits": 0,
+          "net": 82,
+          "total": 853,
+          "bench": 10,
+          "overall_rank": 2346161
+        },
+        {
+          "gw": 16,
+          "points": 81,
+          "hits": 0,
+          "net": 81,
+          "total": 934,
+          "bench": 21,
+          "overall_rank": 2295156
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 934,
+          "bench": 0,
+          "overall_rank": 2295156
+        }
+      ]
+    },
+    {
+      "entry": 3983742,
+      "manager": "Vaughan Cosbie-Ross",
+      "team": "The Roving Chefs",
+      "rank": 13,
+      "last_rank": 15,
+      "rank_movement": 2,
+      "official_total": 936,
+      "gw_chip": null,
+      "gross_points": 919,
+      "hits": 0,
+      "total": 919,
+      "gw_points": 0,
+      "gw_hits": 0,
+      "chips_used": [
+        "bboost"
+      ],
+      "history": [
+        {
+          "gw": 1,
+          "points": 39,
+          "hits": 0,
+          "net": 39,
+          "total": 39,
+          "bench": 17,
+          "overall_rank": 7295417
+        },
+        {
+          "gw": 2,
+          "points": 105,
+          "hits": 0,
+          "net": 105,
+          "total": 144,
+          "bench": 19,
+          "overall_rank": 2687636
+        },
+        {
+          "gw": 3,
+          "points": 62,
+          "hits": 0,
+          "net": 62,
+          "total": 206,
+          "bench": 0,
+          "overall_rank": 1658210
+        },
+        {
+          "gw": 4,
+          "points": 75,
+          "hits": 0,
+          "net": 75,
+          "total": 281,
+          "bench": 4,
+          "overall_rank": 1841599
+        },
+        {
+          "gw": 5,
+          "points": 48,
+          "hits": 0,
+          "net": 48,
+          "total": 329,
+          "bench": 5,
+          "overall_rank": 1927517
+        },
+        {
+          "gw": 6,
+          "points": 44,
+          "hits": 0,
+          "net": 44,
+          "total": 373,
+          "bench": 12,
+          "overall_rank": 3381498
+        },
+        {
+          "gw": 7,
+          "points": 68,
+          "hits": 0,
+          "net": 68,
+          "total": 441,
+          "bench": 2,
+          "overall_rank": 3031133
+        },
+        {
+          "gw": 8,
+          "points": 54,
+          "hits": 0,
+          "net": 54,
+          "total": 495,
+          "bench": 0,
+          "overall_rank": 2551739
+        },
+        {
+          "gw": 9,
+          "points": 48,
+          "hits": 0,
+          "net": 48,
+          "total": 543,
+          "bench": 0,
+          "overall_rank": 2720127
+        },
+        {
+          "gw": 10,
+          "points": 55,
+          "hits": 0,
+          "net": 55,
+          "total": 598,
+          "bench": 0,
+          "overall_rank": 2908024
+        },
+        {
+          "gw": 11,
+          "points": 39,
+          "hits": 0,
+          "net": 39,
+          "total": 637,
+          "bench": 1,
+          "overall_rank": 2757813
+        },
+        {
+          "gw": 12,
+          "points": 61,
+          "hits": 0,
+          "net": 61,
+          "total": 698,
+          "bench": 7,
+          "overall_rank": 2236378
+        },
+        {
+          "gw": 13,
+          "points": 41,
+          "hits": 0,
+          "net": 41,
+          "total": 739,
+          "bench": 0,
+          "overall_rank": 2498599
+        },
+        {
+          "gw": 14,
+          "points": 46,
+          "hits": 0,
+          "net": 46,
+          "total": 785,
+          "bench": 2,
+          "overall_rank": 2574542
+        },
+        {
+          "gw": 15,
+          "points": 69,
+          "hits": 0,
+          "net": 69,
+          "total": 854,
+          "bench": 0,
+          "overall_rank": 2288506
+        },
+        {
+          "gw": 16,
+          "points": 65,
+          "hits": 0,
+          "net": 65,
+          "total": 919,
+          "bench": 1,
+          "overall_rank": 2806025
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 919,
+          "bench": 0,
+          "overall_rank": 2806025
+        }
+      ]
+    },
+    {
+      "entry": 3682024,
+      "manager": "Cathy Eckett-Brown",
+      "team": "Eccles FC",
+      "rank": 14,
+      "last_rank": 13,
+      "rank_movement": -1,
+      "official_total": 933,
+      "gw_chip": "wildcard",
+      "gross_points": 930,
+      "hits": 0,
+      "total": 930,
+      "gw_points": 0,
+      "gw_hits": 0,
+      "chips_used": [
+        "freehit",
+        "3xc",
+        "wildcard"
+      ],
+      "history": [
+        {
+          "gw": 1,
+          "points": 39,
+          "hits": 0,
+          "net": 39,
+          "total": 39,
+          "bench": 17,
+          "overall_rank": 7295417
+        },
+        {
+          "gw": 2,
+          "points": 101,
+          "hits": 0,
+          "net": 101,
+          "total": 140,
+          "bench": 19,
+          "overall_rank": 3210492
+        },
+        {
+          "gw": 3,
+          "points": 50,
+          "hits": 0,
+          "net": 50,
+          "total": 190,
+          "bench": 7,
+          "overall_rank": 3557120
+        },
+        {
+          "gw": 4,
+          "points": 55,
+          "hits": 0,
+          "net": 55,
+          "total": 245,
+          "bench": 11,
+          "overall_rank": 5163773
+        },
+        {
+          "gw": 5,
+          "points": 50,
+          "hits": 0,
+          "net": 50,
+          "total": 295,
+          "bench": 9,
+          "overall_rank": 4925389
+        },
+        {
+          "gw": 6,
+          "points": 53,
+          "hits": 0,
+          "net": 53,
+          "total": 348,
+          "bench": 6,
+          "overall_rank": 5293936
+        },
+        {
+          "gw": 7,
+          "points": 59,
+          "hits": 0,
+          "net": 59,
+          "total": 407,
+          "bench": 3,
+          "overall_rank": 5264857
+        },
+        {
+          "gw": 8,
+          "points": 58,
+          "hits": 0,
+          "net": 58,
+          "total": 465,
+          "bench": 0,
+          "overall_rank": 4464767
+        },
+        {
+          "gw": 9,
+          "points": 58,
+          "hits": 0,
+          "net": 58,
+          "total": 523,
+          "bench": 9,
+          "overall_rank": 3865778
+        },
+        {
+          "gw": 10,
+          "points": 66,
+          "hits": 0,
+          "net": 66,
+          "total": 589,
+          "bench": 13,
+          "overall_rank": 3375671
+        },
+        {
+          "gw": 11,
+          "points": 39,
+          "hits": 0,
+          "net": 39,
+          "total": 628,
+          "bench": 6,
+          "overall_rank": 3210419
+        },
+        {
+          "gw": 12,
+          "points": 59,
+          "hits": 0,
+          "net": 59,
+          "total": 687,
+          "bench": 4,
+          "overall_rank": 2740624
+        },
+        {
+          "gw": 13,
+          "points": 49,
+          "hits": 0,
+          "net": 49,
+          "total": 736,
+          "bench": 0,
+          "overall_rank": 2639702
+        },
+        {
+          "gw": 14,
+          "points": 44,
+          "hits": 0,
+          "net": 44,
+          "total": 780,
+          "bench": 4,
+          "overall_rank": 2800561
+        },
+        {
+          "gw": 15,
+          "points": 63,
+          "hits": 0,
+          "net": 63,
+          "total": 843,
+          "bench": 3,
+          "overall_rank": 2737898
+        },
+        {
+          "gw": 16,
+          "points": 87,
+          "hits": 0,
+          "net": 87,
+          "total": 930,
+          "bench": 13,
+          "overall_rank": 2427690
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 930,
+          "bench": 0,
+          "overall_rank": 2427690
+        }
+      ]
+    },
+    {
+      "entry": 6325720,
+      "manager": "Dan Birkinshaw",
+      "team": "MadjoKarp",
+      "rank": 15,
+      "last_rank": 16,
+      "rank_movement": 1,
+      "official_total": 923,
+      "gw_chip": "wildcard",
+      "gross_points": 915,
+      "hits": 0,
+      "total": 915,
+      "gw_points": 0,
+      "gw_hits": 0,
+      "chips_used": [
+        "3xc",
+        "bboost",
+        "wildcard"
+      ],
+      "history": [
+        {
+          "gw": 1,
+          "points": 53,
+          "hits": 0,
+          "net": 53,
+          "total": 53,
+          "bench": 4,
+          "overall_rank": 3482299
+        },
+        {
+          "gw": 2,
+          "points": 74,
+          "hits": 0,
+          "net": 74,
+          "total": 127,
+          "bench": 10,
+          "overall_rank": 5026449
+        },
+        {
+          "gw": 3,
+          "points": 61,
+          "hits": 0,
+          "net": 61,
+          "total": 188,
+          "bench": 5,
+          "overall_rank": 3844486
+        },
+        {
+          "gw": 4,
+          "points": 66,
+          "hits": 0,
+          "net": 66,
+          "total": 254,
+          "bench": 8,
+          "overall_rank": 4304322
+        },
+        {
+          "gw": 5,
+          "points": 45,
+          "hits": 0,
+          "net": 45,
+          "total": 299,
+          "bench": 6,
+          "overall_rank": 4586663
+        },
+        {
+          "gw": 6,
+          "points": 87,
+          "hits": 0,
+          "net": 87,
+          "total": 386,
+          "bench": 2,
+          "overall_rank": 2480910
+        },
+        {
+          "gw": 7,
+          "points": 71,
+          "hits": 0,
+          "net": 71,
+          "total": 457,
+          "bench": 10,
+          "overall_rank": 2111791
+        },
+        {
+          "gw": 8,
+          "points": 29,
+          "hits": 0,
+          "net": 29,
+          "total": 486,
+          "bench": 8,
+          "overall_rank": 3136773
+        },
+        {
+          "gw": 9,
+          "points": 57,
+          "hits": 0,
+          "net": 57,
+          "total": 543,
+          "bench": 20,
+          "overall_rank": 2745870
+        },
+        {
+          "gw": 10,
+          "points": 67,
+          "hits": 0,
+          "net": 67,
+          "total": 610,
+          "bench": 16,
+          "overall_rank": 2357612
+        },
+        {
+          "gw": 11,
+          "points": 42,
+          "hits": 0,
+          "net": 42,
+          "total": 652,
+          "bench": 0,
+          "overall_rank": 2098439
+        },
+        {
+          "gw": 12,
+          "points": 54,
+          "hits": 0,
+          "net": 54,
+          "total": 706,
+          "bench": 11,
+          "overall_rank": 1934042
+        },
+        {
+          "gw": 13,
+          "points": 57,
+          "hits": 0,
+          "net": 57,
+          "total": 763,
+          "bench": 9,
+          "overall_rank": 1594559
+        },
+        {
+          "gw": 14,
+          "points": 28,
+          "hits": 0,
+          "net": 28,
+          "total": 791,
+          "bench": 8,
+          "overall_rank": 2349463
+        },
+        {
+          "gw": 15,
+          "points": 41,
+          "hits": 0,
+          "net": 41,
+          "total": 832,
+          "bench": 15,
+          "overall_rank": 3210650
+        },
+        {
+          "gw": 16,
+          "points": 83,
+          "hits": 0,
+          "net": 83,
+          "total": 915,
+          "bench": 6,
+          "overall_rank": 2974722
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 915,
+          "bench": 0,
+          "overall_rank": 2974722
         }
       ]
     },
@@ -2168,15 +2635,15 @@
       "entry": 5263666,
       "manager": "James Geary",
       "team": "Šeško Express",
-      "rank": 14,
-      "last_rank": 16,
-      "rank_movement": 2,
-      "official_total": 919,
+      "rank": 16,
+      "last_rank": 14,
+      "rank_movement": -2,
+      "official_total": 922,
       "gw_chip": null,
       "gross_points": 920,
       "hits": 0,
       "total": 920,
-      "gw_points": 83,
+      "gw_points": 0,
       "gw_hits": 0,
       "chips_used": [
         "freehit",
@@ -2328,6 +2795,15 @@
           "total": 920,
           "bench": 6,
           "overall_rank": 2779197
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 920,
+          "bench": 0,
+          "overall_rank": 2779197
         }
       ]
     },
@@ -2335,15 +2811,15 @@
       "entry": 1611291,
       "manager": "Callum Bowness",
       "team": "Schär Me the Money",
-      "rank": 15,
-      "last_rank": 15,
+      "rank": 17,
+      "last_rank": 17,
       "rank_movement": 0,
-      "official_total": 910,
+      "official_total": 914,
       "gw_chip": null,
       "gross_points": 912,
       "hits": 0,
       "total": 912,
-      "gw_points": 71,
+      "gw_points": 0,
       "gw_hits": 0,
       "chips_used": [],
       "history": [
@@ -2490,497 +2966,15 @@
           "total": 912,
           "bench": 9,
           "overall_rank": 3061645
-        }
-      ]
-    },
-    {
-      "entry": 6325720,
-      "manager": "Dan Birkinshaw",
-      "team": "MadjoKarp",
-      "rank": 16,
-      "last_rank": 18,
-      "rank_movement": 2,
-      "official_total": 903,
-      "gw_chip": null,
-      "gross_points": 915,
-      "hits": 0,
-      "total": 915,
-      "gw_points": 83,
-      "gw_hits": 0,
-      "chips_used": [
-        "3xc",
-        "bboost"
-      ],
-      "history": [
-        {
-          "gw": 1,
-          "points": 53,
-          "hits": 0,
-          "net": 53,
-          "total": 53,
-          "bench": 4,
-          "overall_rank": 3482299
         },
         {
-          "gw": 2,
-          "points": 74,
+          "gw": 17,
+          "points": 0,
           "hits": 0,
-          "net": 74,
-          "total": 127,
-          "bench": 10,
-          "overall_rank": 5026449
-        },
-        {
-          "gw": 3,
-          "points": 61,
-          "hits": 0,
-          "net": 61,
-          "total": 188,
-          "bench": 5,
-          "overall_rank": 3844486
-        },
-        {
-          "gw": 4,
-          "points": 66,
-          "hits": 0,
-          "net": 66,
-          "total": 254,
-          "bench": 8,
-          "overall_rank": 4304322
-        },
-        {
-          "gw": 5,
-          "points": 45,
-          "hits": 0,
-          "net": 45,
-          "total": 299,
-          "bench": 6,
-          "overall_rank": 4586663
-        },
-        {
-          "gw": 6,
-          "points": 87,
-          "hits": 0,
-          "net": 87,
-          "total": 386,
-          "bench": 2,
-          "overall_rank": 2480910
-        },
-        {
-          "gw": 7,
-          "points": 71,
-          "hits": 0,
-          "net": 71,
-          "total": 457,
-          "bench": 10,
-          "overall_rank": 2111791
-        },
-        {
-          "gw": 8,
-          "points": 29,
-          "hits": 0,
-          "net": 29,
-          "total": 486,
-          "bench": 8,
-          "overall_rank": 3136773
-        },
-        {
-          "gw": 9,
-          "points": 57,
-          "hits": 0,
-          "net": 57,
-          "total": 543,
-          "bench": 20,
-          "overall_rank": 2745870
-        },
-        {
-          "gw": 10,
-          "points": 67,
-          "hits": 0,
-          "net": 67,
-          "total": 610,
-          "bench": 16,
-          "overall_rank": 2357612
-        },
-        {
-          "gw": 11,
-          "points": 42,
-          "hits": 0,
-          "net": 42,
-          "total": 652,
+          "net": 0,
+          "total": 912,
           "bench": 0,
-          "overall_rank": 2098439
-        },
-        {
-          "gw": 12,
-          "points": 54,
-          "hits": 0,
-          "net": 54,
-          "total": 706,
-          "bench": 11,
-          "overall_rank": 1934042
-        },
-        {
-          "gw": 13,
-          "points": 57,
-          "hits": 0,
-          "net": 57,
-          "total": 763,
-          "bench": 9,
-          "overall_rank": 1594559
-        },
-        {
-          "gw": 14,
-          "points": 28,
-          "hits": 0,
-          "net": 28,
-          "total": 791,
-          "bench": 8,
-          "overall_rank": 2349463
-        },
-        {
-          "gw": 15,
-          "points": 41,
-          "hits": 0,
-          "net": 41,
-          "total": 832,
-          "bench": 15,
-          "overall_rank": 3210650
-        },
-        {
-          "gw": 16,
-          "points": 83,
-          "hits": 0,
-          "net": 83,
-          "total": 915,
-          "bench": 6,
-          "overall_rank": 2974722
-        }
-      ]
-    },
-    {
-      "entry": 3983742,
-      "manager": "Vaughan Cosbie-Ross",
-      "team": "The Roving Chefs",
-      "rank": 17,
-      "last_rank": 11,
-      "rank_movement": -6,
-      "official_total": 902,
-      "gw_chip": null,
-      "gross_points": 919,
-      "hits": 0,
-      "total": 919,
-      "gw_points": 65,
-      "gw_hits": 0,
-      "chips_used": [
-        "bboost"
-      ],
-      "history": [
-        {
-          "gw": 1,
-          "points": 39,
-          "hits": 0,
-          "net": 39,
-          "total": 39,
-          "bench": 17,
-          "overall_rank": 7295417
-        },
-        {
-          "gw": 2,
-          "points": 105,
-          "hits": 0,
-          "net": 105,
-          "total": 144,
-          "bench": 19,
-          "overall_rank": 2687636
-        },
-        {
-          "gw": 3,
-          "points": 62,
-          "hits": 0,
-          "net": 62,
-          "total": 206,
-          "bench": 0,
-          "overall_rank": 1658210
-        },
-        {
-          "gw": 4,
-          "points": 75,
-          "hits": 0,
-          "net": 75,
-          "total": 281,
-          "bench": 4,
-          "overall_rank": 1841599
-        },
-        {
-          "gw": 5,
-          "points": 48,
-          "hits": 0,
-          "net": 48,
-          "total": 329,
-          "bench": 5,
-          "overall_rank": 1927517
-        },
-        {
-          "gw": 6,
-          "points": 44,
-          "hits": 0,
-          "net": 44,
-          "total": 373,
-          "bench": 12,
-          "overall_rank": 3381498
-        },
-        {
-          "gw": 7,
-          "points": 68,
-          "hits": 0,
-          "net": 68,
-          "total": 441,
-          "bench": 2,
-          "overall_rank": 3031133
-        },
-        {
-          "gw": 8,
-          "points": 54,
-          "hits": 0,
-          "net": 54,
-          "total": 495,
-          "bench": 0,
-          "overall_rank": 2551739
-        },
-        {
-          "gw": 9,
-          "points": 48,
-          "hits": 0,
-          "net": 48,
-          "total": 543,
-          "bench": 0,
-          "overall_rank": 2720127
-        },
-        {
-          "gw": 10,
-          "points": 55,
-          "hits": 0,
-          "net": 55,
-          "total": 598,
-          "bench": 0,
-          "overall_rank": 2908024
-        },
-        {
-          "gw": 11,
-          "points": 39,
-          "hits": 0,
-          "net": 39,
-          "total": 637,
-          "bench": 1,
-          "overall_rank": 2757813
-        },
-        {
-          "gw": 12,
-          "points": 61,
-          "hits": 0,
-          "net": 61,
-          "total": 698,
-          "bench": 7,
-          "overall_rank": 2236378
-        },
-        {
-          "gw": 13,
-          "points": 41,
-          "hits": 0,
-          "net": 41,
-          "total": 739,
-          "bench": 0,
-          "overall_rank": 2498599
-        },
-        {
-          "gw": 14,
-          "points": 46,
-          "hits": 0,
-          "net": 46,
-          "total": 785,
-          "bench": 2,
-          "overall_rank": 2574542
-        },
-        {
-          "gw": 15,
-          "points": 69,
-          "hits": 0,
-          "net": 69,
-          "total": 854,
-          "bench": 0,
-          "overall_rank": 2288506
-        },
-        {
-          "gw": 16,
-          "points": 65,
-          "hits": 0,
-          "net": 65,
-          "total": 919,
-          "bench": 1,
-          "overall_rank": 2806025
-        }
-      ]
-    },
-    {
-      "entry": 6307268,
-      "manager": "amy warden",
-      "team": "Palmer Violets",
-      "rank": 18,
-      "last_rank": 17,
-      "rank_movement": -1,
-      "official_total": 890,
-      "gw_chip": null,
-      "gross_points": 894,
-      "hits": 0,
-      "total": 894,
-      "gw_points": 59,
-      "gw_hits": 0,
-      "chips_used": [],
-      "history": [
-        {
-          "gw": 1,
-          "points": 63,
-          "hits": 0,
-          "net": 63,
-          "total": 63,
-          "bench": 10,
-          "overall_rank": 1282717
-        },
-        {
-          "gw": 2,
-          "points": 66,
-          "hits": 0,
-          "net": 66,
-          "total": 129,
-          "bench": 12,
-          "overall_rank": 4745016
-        },
-        {
-          "gw": 3,
-          "points": 47,
-          "hits": 0,
-          "net": 47,
-          "total": 176,
-          "bench": 5,
-          "overall_rank": 5333191
-        },
-        {
-          "gw": 4,
-          "points": 88,
-          "hits": 0,
-          "net": 88,
-          "total": 264,
-          "bench": 8,
-          "overall_rank": 3359831
-        },
-        {
-          "gw": 5,
-          "points": 35,
-          "hits": 0,
-          "net": 35,
-          "total": 299,
-          "bench": 3,
-          "overall_rank": 4566521
-        },
-        {
-          "gw": 6,
-          "points": 66,
-          "hits": 0,
-          "net": 66,
-          "total": 365,
-          "bench": 0,
-          "overall_rank": 4001268
-        },
-        {
-          "gw": 7,
-          "points": 56,
-          "hits": 0,
-          "net": 56,
-          "total": 421,
-          "bench": 7,
-          "overall_rank": 4344405
-        },
-        {
-          "gw": 8,
-          "points": 41,
-          "hits": 0,
-          "net": 41,
-          "total": 462,
-          "bench": 1,
-          "overall_rank": 4661980
-        },
-        {
-          "gw": 9,
-          "points": 49,
-          "hits": 0,
-          "net": 49,
-          "total": 511,
-          "bench": 2,
-          "overall_rank": 4557142
-        },
-        {
-          "gw": 10,
-          "points": 47,
-          "hits": 0,
-          "net": 47,
-          "total": 558,
-          "bench": 9,
-          "overall_rank": 5020788
-        },
-        {
-          "gw": 11,
-          "points": 51,
-          "hits": 0,
-          "net": 51,
-          "total": 609,
-          "bench": 14,
-          "overall_rank": 4197187
-        },
-        {
-          "gw": 12,
-          "points": 52,
-          "hits": 0,
-          "net": 52,
-          "total": 661,
-          "bench": 12,
-          "overall_rank": 3984571
-        },
-        {
-          "gw": 13,
-          "points": 41,
-          "hits": 0,
-          "net": 41,
-          "total": 702,
-          "bench": 5,
-          "overall_rank": 4201845
-        },
-        {
-          "gw": 14,
-          "points": 58,
-          "hits": 0,
-          "net": 58,
-          "total": 760,
-          "bench": 12,
-          "overall_rank": 3709930
-        },
-        {
-          "gw": 15,
-          "points": 75,
-          "hits": 0,
-          "net": 75,
-          "total": 835,
-          "bench": 8,
-          "overall_rank": 3057924
-        },
-        {
-          "gw": 16,
-          "points": 59,
-          "hits": 0,
-          "net": 59,
-          "total": 894,
-          "bench": 9,
-          "overall_rank": 3737616
+          "overall_rank": 3061645
         }
       ]
     },
@@ -2988,15 +2982,15 @@
       "entry": 1278525,
       "manager": "Jamie Mitchell",
       "team": "wataru doing?",
-      "rank": 19,
+      "rank": 18,
       "last_rank": 19,
-      "rank_movement": 0,
-      "official_total": 883,
+      "rank_movement": 1,
+      "official_total": 899,
       "gw_chip": null,
       "gross_points": 890,
       "hits": 0,
       "total": 890,
-      "gw_points": 72,
+      "gw_points": 0,
       "gw_hits": 0,
       "chips_used": [
         "bboost",
@@ -3147,6 +3141,15 @@
           "total": 890,
           "bench": 2,
           "overall_rank": 3895488
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 890,
+          "bench": 0,
+          "overall_rank": 3895488
         }
       ]
     },
@@ -3154,15 +3157,15 @@
       "entry": 6294084,
       "manager": "Chris Beeden",
       "team": "ParkToon26",
-      "rank": 20,
-      "last_rank": 21,
+      "rank": 19,
+      "last_rank": 20,
       "rank_movement": 1,
-      "official_total": 880,
+      "official_total": 899,
       "gw_chip": null,
       "gross_points": 889,
       "hits": 4,
       "total": 885,
-      "gw_points": 88,
+      "gw_points": 0,
       "gw_hits": 0,
       "chips_used": [
         "wildcard",
@@ -3314,171 +3317,186 @@
           "total": 885,
           "bench": 4,
           "overall_rank": 4097608
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 885,
+          "bench": 0,
+          "overall_rank": 4097608
         }
       ]
     },
     {
-      "entry": 5006658,
-      "manager": "Abi Speight",
-      "team": "Fantaspeight",
-      "rank": 21,
-      "last_rank": 22,
-      "rank_movement": 1,
-      "official_total": 845,
+      "entry": 6307268,
+      "manager": "amy warden",
+      "team": "Palmer Violets",
+      "rank": 20,
+      "last_rank": 18,
+      "rank_movement": -2,
+      "official_total": 896,
       "gw_chip": null,
-      "gross_points": 849,
+      "gross_points": 894,
       "hits": 0,
-      "total": 849,
-      "gw_points": 55,
+      "total": 894,
+      "gw_points": 0,
       "gw_hits": 0,
-      "chips_used": [
-        "bboost",
-        "3xc"
-      ],
+      "chips_used": [],
       "history": [
         {
           "gw": 1,
-          "points": 56,
+          "points": 63,
           "hits": 0,
-          "net": 56,
-          "total": 56,
-          "bench": 15,
-          "overall_rank": 2677591
+          "net": 63,
+          "total": 63,
+          "bench": 10,
+          "overall_rank": 1282717
         },
         {
           "gw": 2,
-          "points": 72,
-          "hits": 0,
-          "net": 72,
-          "total": 128,
-          "bench": 0,
-          "overall_rank": 4886627
-        },
-        {
-          "gw": 3,
-          "points": 58,
-          "hits": 0,
-          "net": 58,
-          "total": 186,
-          "bench": 9,
-          "overall_rank": 4044609
-        },
-        {
-          "gw": 4,
           "points": 66,
           "hits": 0,
           "net": 66,
-          "total": 252,
-          "bench": 10,
-          "overall_rank": 4499826
-        },
-        {
-          "gw": 5,
-          "points": 30,
-          "hits": 0,
-          "net": 30,
-          "total": 282,
+          "total": 129,
           "bench": 12,
-          "overall_rank": 6100149
+          "overall_rank": 4745016
         },
         {
-          "gw": 6,
-          "points": 52,
-          "hits": 0,
-          "net": 52,
-          "total": 334,
-          "bench": 6,
-          "overall_rank": 6320400
-        },
-        {
-          "gw": 7,
-          "points": 72,
-          "hits": 0,
-          "net": 72,
-          "total": 406,
-          "bench": 6,
-          "overall_rank": 5358903
-        },
-        {
-          "gw": 8,
-          "points": 55,
-          "hits": 0,
-          "net": 55,
-          "total": 461,
-          "bench": 13,
-          "overall_rank": 4745032
-        },
-        {
-          "gw": 9,
-          "points": 61,
-          "hits": 0,
-          "net": 61,
-          "total": 522,
-          "bench": 8,
-          "overall_rank": 3924391
-        },
-        {
-          "gw": 10,
-          "points": 49,
-          "hits": 0,
-          "net": 49,
-          "total": 571,
-          "bench": 13,
-          "overall_rank": 4340604
-        },
-        {
-          "gw": 11,
+          "gw": 3,
           "points": 47,
           "hits": 0,
           "net": 47,
-          "total": 618,
-          "bench": 10,
-          "overall_rank": 3730429
+          "total": 176,
+          "bench": 5,
+          "overall_rank": 5333191
+        },
+        {
+          "gw": 4,
+          "points": 88,
+          "hits": 0,
+          "net": 88,
+          "total": 264,
+          "bench": 8,
+          "overall_rank": 3359831
+        },
+        {
+          "gw": 5,
+          "points": 35,
+          "hits": 0,
+          "net": 35,
+          "total": 299,
+          "bench": 3,
+          "overall_rank": 4566521
+        },
+        {
+          "gw": 6,
+          "points": 66,
+          "hits": 0,
+          "net": 66,
+          "total": 365,
+          "bench": 0,
+          "overall_rank": 4001268
+        },
+        {
+          "gw": 7,
+          "points": 56,
+          "hits": 0,
+          "net": 56,
+          "total": 421,
+          "bench": 7,
+          "overall_rank": 4344405
+        },
+        {
+          "gw": 8,
+          "points": 41,
+          "hits": 0,
+          "net": 41,
+          "total": 462,
+          "bench": 1,
+          "overall_rank": 4661980
+        },
+        {
+          "gw": 9,
+          "points": 49,
+          "hits": 0,
+          "net": 49,
+          "total": 511,
+          "bench": 2,
+          "overall_rank": 4557142
+        },
+        {
+          "gw": 10,
+          "points": 47,
+          "hits": 0,
+          "net": 47,
+          "total": 558,
+          "bench": 9,
+          "overall_rank": 5020788
+        },
+        {
+          "gw": 11,
+          "points": 51,
+          "hits": 0,
+          "net": 51,
+          "total": 609,
+          "bench": 14,
+          "overall_rank": 4197187
         },
         {
           "gw": 12,
-          "points": 36,
+          "points": 52,
           "hits": 0,
-          "net": 36,
-          "total": 654,
-          "bench": 4,
-          "overall_rank": 4347359
+          "net": 52,
+          "total": 661,
+          "bench": 12,
+          "overall_rank": 3984571
         },
         {
           "gw": 13,
-          "points": 34,
+          "points": 41,
           "hits": 0,
-          "net": 34,
-          "total": 688,
-          "bench": 13,
-          "overall_rank": 4882479
+          "net": 41,
+          "total": 702,
+          "bench": 5,
+          "overall_rank": 4201845
         },
         {
           "gw": 14,
-          "points": 46,
+          "points": 58,
           "hits": 0,
-          "net": 46,
-          "total": 734,
-          "bench": 18,
-          "overall_rank": 4963527
+          "net": 58,
+          "total": 760,
+          "bench": 12,
+          "overall_rank": 3709930
         },
         {
           "gw": 15,
-          "points": 60,
+          "points": 75,
           "hits": 0,
-          "net": 60,
-          "total": 794,
-          "bench": 18,
-          "overall_rank": 4870632
+          "net": 75,
+          "total": 835,
+          "bench": 8,
+          "overall_rank": 3057924
         },
         {
           "gw": 16,
-          "points": 55,
+          "points": 59,
           "hits": 0,
-          "net": 55,
-          "total": 849,
-          "bench": 14,
-          "overall_rank": 5434707
+          "net": 59,
+          "total": 894,
+          "bench": 9,
+          "overall_rank": 3737616
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 894,
+          "bench": 0,
+          "overall_rank": 3737616
         }
       ]
     },
@@ -3486,15 +3504,15 @@
       "entry": 3626804,
       "manager": "Ali Smith",
       "team": "Bamba No. 8",
-      "rank": 22,
-      "last_rank": 23,
-      "rank_movement": 1,
-      "official_total": 845,
+      "rank": 21,
+      "last_rank": 21,
+      "rank_movement": 0,
+      "official_total": 877,
       "gw_chip": null,
       "gross_points": 880,
       "hits": 20,
       "total": 860,
-      "gw_points": 68,
+      "gw_points": 0,
       "gw_hits": 0,
       "chips_used": [],
       "history": [
@@ -3641,6 +3659,15 @@
           "total": 860,
           "bench": 2,
           "overall_rank": 5039231
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 860,
+          "bench": 0,
+          "overall_rank": 5039231
         }
       ]
     },
@@ -3648,15 +3675,15 @@
       "entry": 2570107,
       "manager": "Georg Coakley",
       "team": "Georgingham Unai-ted",
-      "rank": 23,
-      "last_rank": 20,
-      "rank_movement": -3,
-      "official_total": 842,
+      "rank": 22,
+      "last_rank": 23,
+      "rank_movement": 1,
+      "official_total": 866,
       "gw_chip": null,
       "gross_points": 848,
       "hits": 0,
       "total": 848,
-      "gw_points": 45,
+      "gw_points": 0,
       "gw_hits": 0,
       "chips_used": [
         "3xc",
@@ -3806,6 +3833,15 @@
           "total": 848,
           "bench": 4,
           "overall_rank": 5463768
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 848,
+          "bench": 0,
+          "overall_rank": 5463768
         }
       ]
     },
@@ -3813,15 +3849,15 @@
       "entry": 7986035,
       "manager": "Paul Ray",
       "team": "This my year FC",
-      "rank": 24,
+      "rank": 23,
       "last_rank": 24,
-      "rank_movement": 0,
-      "official_total": 841,
+      "rank_movement": 1,
+      "official_total": 849,
       "gw_chip": null,
       "gross_points": 847,
       "hits": 0,
       "total": 847,
-      "gw_points": 65,
+      "gw_points": 0,
       "gw_hits": 0,
       "chips_used": [],
       "history": [
@@ -3968,6 +4004,190 @@
           "total": 847,
           "bench": 2,
           "overall_rank": 5491155
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 847,
+          "bench": 0,
+          "overall_rank": 5491155
+        }
+      ]
+    },
+    {
+      "entry": 5006658,
+      "manager": "Abi Speight",
+      "team": "Fantaspeight",
+      "rank": 24,
+      "last_rank": 22,
+      "rank_movement": -2,
+      "official_total": 849,
+      "gw_chip": "freehit",
+      "gross_points": 849,
+      "hits": 0,
+      "total": 849,
+      "gw_points": 0,
+      "gw_hits": 0,
+      "chips_used": [
+        "bboost",
+        "3xc",
+        "freehit"
+      ],
+      "history": [
+        {
+          "gw": 1,
+          "points": 56,
+          "hits": 0,
+          "net": 56,
+          "total": 56,
+          "bench": 15,
+          "overall_rank": 2677591
+        },
+        {
+          "gw": 2,
+          "points": 72,
+          "hits": 0,
+          "net": 72,
+          "total": 128,
+          "bench": 0,
+          "overall_rank": 4886627
+        },
+        {
+          "gw": 3,
+          "points": 58,
+          "hits": 0,
+          "net": 58,
+          "total": 186,
+          "bench": 9,
+          "overall_rank": 4044609
+        },
+        {
+          "gw": 4,
+          "points": 66,
+          "hits": 0,
+          "net": 66,
+          "total": 252,
+          "bench": 10,
+          "overall_rank": 4499826
+        },
+        {
+          "gw": 5,
+          "points": 30,
+          "hits": 0,
+          "net": 30,
+          "total": 282,
+          "bench": 12,
+          "overall_rank": 6100149
+        },
+        {
+          "gw": 6,
+          "points": 52,
+          "hits": 0,
+          "net": 52,
+          "total": 334,
+          "bench": 6,
+          "overall_rank": 6320400
+        },
+        {
+          "gw": 7,
+          "points": 72,
+          "hits": 0,
+          "net": 72,
+          "total": 406,
+          "bench": 6,
+          "overall_rank": 5358903
+        },
+        {
+          "gw": 8,
+          "points": 55,
+          "hits": 0,
+          "net": 55,
+          "total": 461,
+          "bench": 13,
+          "overall_rank": 4745032
+        },
+        {
+          "gw": 9,
+          "points": 61,
+          "hits": 0,
+          "net": 61,
+          "total": 522,
+          "bench": 8,
+          "overall_rank": 3924391
+        },
+        {
+          "gw": 10,
+          "points": 49,
+          "hits": 0,
+          "net": 49,
+          "total": 571,
+          "bench": 13,
+          "overall_rank": 4340604
+        },
+        {
+          "gw": 11,
+          "points": 47,
+          "hits": 0,
+          "net": 47,
+          "total": 618,
+          "bench": 10,
+          "overall_rank": 3730429
+        },
+        {
+          "gw": 12,
+          "points": 36,
+          "hits": 0,
+          "net": 36,
+          "total": 654,
+          "bench": 4,
+          "overall_rank": 4347359
+        },
+        {
+          "gw": 13,
+          "points": 34,
+          "hits": 0,
+          "net": 34,
+          "total": 688,
+          "bench": 13,
+          "overall_rank": 4882479
+        },
+        {
+          "gw": 14,
+          "points": 46,
+          "hits": 0,
+          "net": 46,
+          "total": 734,
+          "bench": 18,
+          "overall_rank": 4963527
+        },
+        {
+          "gw": 15,
+          "points": 60,
+          "hits": 0,
+          "net": 60,
+          "total": 794,
+          "bench": 18,
+          "overall_rank": 4870632
+        },
+        {
+          "gw": 16,
+          "points": 55,
+          "hits": 0,
+          "net": 55,
+          "total": 849,
+          "bench": 14,
+          "overall_rank": 5434707
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 849,
+          "bench": 0,
+          "overall_rank": 5434707
         }
       ]
     },
@@ -3976,14 +4196,14 @@
       "manager": "Hayley Phelan",
       "team": "HLP FC",
       "rank": 25,
-      "last_rank": 26,
-      "rank_movement": 1,
-      "official_total": 831,
+      "last_rank": 25,
+      "rank_movement": 0,
+      "official_total": 845,
       "gw_chip": null,
       "gross_points": 835,
       "hits": 0,
       "total": 835,
-      "gw_points": 84,
+      "gw_points": 0,
       "gw_hits": 0,
       "chips_used": [
         "3xc",
@@ -4133,6 +4353,15 @@
           "total": 835,
           "bench": 7,
           "overall_rank": 5924504
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 835,
+          "bench": 0,
+          "overall_rank": 5924504
         }
       ]
     },
@@ -4141,14 +4370,14 @@
       "manager": "Alan Eckett-Brown",
       "team": "Wirtz Case Scenario",
       "rank": 26,
-      "last_rank": 25,
-      "rank_movement": -1,
+      "last_rank": 26,
+      "rank_movement": 0,
       "official_total": 818,
-      "gw_chip": "3xc",
+      "gw_chip": null,
       "gross_points": 818,
       "hits": 0,
       "total": 818,
-      "gw_points": 59,
+      "gw_points": 0,
       "gw_hits": 0,
       "chips_used": [
         "wildcard",
@@ -4297,6 +4526,15 @@
           "net": 59,
           "total": 818,
           "bench": 3,
+          "overall_rank": 6481926
+        },
+        {
+          "gw": 17,
+          "points": 0,
+          "hits": 0,
+          "net": 0,
+          "total": 818,
+          "bench": 0,
           "overall_rank": 6481926
         }
       ]

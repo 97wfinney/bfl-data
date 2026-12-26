@@ -239,6 +239,21 @@
       "event_transfers": 0,
       "event_transfers_cost": 0,
       "points_on_bench": 13
+    },
+    {
+      "event": 17,
+      "points": 0,
+      "total_points": 930,
+      "rank": null,
+      "rank_sort": null,
+      "overall_rank": 2427690,
+      "percentile_rank": null,
+      "overall_rank_percentage": null,
+      "bank": 2,
+      "value": 1008,
+      "event_transfers": 0,
+      "event_transfers_cost": 0,
+      "points_on_bench": 0
     }
   ],
   "past": [
@@ -265,6 +280,11 @@
       "name": "3xc",
       "time": "2026-12-18T20:22:31.346177Z",
       "event": 16
+    },
+    {
+      "name": "wildcard",
+      "time": "2026-12-26T10:29:48.124071Z",
+      "event": 17
     }
   ]
 }
