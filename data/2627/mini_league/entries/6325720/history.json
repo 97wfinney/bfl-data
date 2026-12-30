@@ -254,6 +254,21 @@
       "event_transfers": 0,
       "event_transfers_cost": 0,
       "points_on_bench": 7
+    },
+    {
+      "event": 18,
+      "points": 4,
+      "total_points": 977,
+      "rank": 10769566,
+      "rank_sort": 10876941,
+      "overall_rank": 3642739,
+      "percentile_rank": 95,
+      "overall_rank_percentage": "32",
+      "bank": 14,
+      "value": 1020,
+      "event_transfers": 0,
+      "event_transfers_cost": 0,
+      "points_on_bench": 12
     }
   ],
   "past": [
@@ -345,6 +360,11 @@
       "name": "wildcard",
       "time": "2026-12-22T09:20:30.955202Z",
       "event": 17
+    },
+    {
+      "name": "freehit",
+      "time": "2026-12-28T07:17:52.137265Z",
+      "event": 18
     }
   ]
 }

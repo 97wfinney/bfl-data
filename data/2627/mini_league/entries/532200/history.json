@@ -254,6 +254,21 @@
       "event_transfers": 0,
       "event_transfers_cost": 0,
       "points_on_bench": 10
+    },
+    {
+      "event": 18,
+      "points": 6,
+      "total_points": 1063,
+      "rank": 10207053,
+      "rank_sort": 10215832,
+      "overall_rank": 1005832,
+      "percentile_rank": 90,
+      "overall_rank_percentage": "9",
+      "bank": 0,
+      "value": 1058,
+      "event_transfers": 0,
+      "event_transfers_cost": 0,
+      "points_on_bench": 0
     }
   ],
   "past": [
@@ -321,6 +336,11 @@
       "name": "3xc",
       "time": "2026-12-01T14:16:47.038604Z",
       "event": 13
+    },
+    {
+      "name": "freehit",
+      "time": "2026-12-29T09:45:26.795469Z",
+      "event": 18
     }
   ]
 }

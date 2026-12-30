@@ -254,6 +254,21 @@
       "event_transfers": 0,
       "event_transfers_cost": 0,
       "points_on_bench": 6
+    },
+    {
+      "event": 18,
+      "points": 22,
+      "total_points": 1011,
+      "rank": 2216962,
+      "rank_sort": 2227014,
+      "overall_rank": 2453892,
+      "percentile_rank": 20,
+      "overall_rank_percentage": "21",
+      "bank": 1,
+      "value": 1006,
+      "event_transfers": 2,
+      "event_transfers_cost": 0,
+      "points_on_bench": 0
     }
   ],
   "past": [
@@ -285,6 +300,11 @@
       "name": "wildcard",
       "time": "2026-12-26T10:29:48.124071Z",
       "event": 17
+    },
+    {
+      "name": "bboost",
+      "time": "2026-12-28T21:19:45.075396Z",
+      "event": 18
     }
   ]
 }
