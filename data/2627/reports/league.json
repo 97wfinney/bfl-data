@@ -1,8 +1,8 @@
 {
   "season": "2627",
   "current_gw": 18,
-  "finished": false,
-  "updated_at": "2026-12-30T15:00:11.177182+00:00",
+  "finished": true,
+  "updated_at": "2026-12-31T15:00:07.988758+00:00",
   "league": {
     "id": 35621,
     "name": "Biddenham Fantasy League"
@@ -17,10 +17,10 @@
       "rank_movement": 0,
       "official_total": 1112,
       "gw_chip": null,
-      "gross_points": 1112,
+      "gross_points": 1179,
       "hits": 0,
-      "total": 1112,
-      "gw_points": 15,
+      "total": 1179,
+      "gw_points": 82,
       "gw_hits": 0,
       "chips_used": [
         "bboost",
@@ -184,12 +184,12 @@
         },
         {
           "gw": 18,
-          "points": 15,
+          "points": 82,
           "hits": 0,
-          "net": 15,
-          "total": 1112,
-          "bench": 0,
-          "overall_rank": 271858
+          "net": 82,
+          "total": 1179,
+          "bench": 3,
+          "overall_rank": 169826
         }
       ]
     },
@@ -202,10 +202,10 @@
       "rank_movement": 0,
       "official_total": 1106,
       "gw_chip": null,
-      "gross_points": 1106,
+      "gross_points": 1154,
       "hits": 0,
-      "total": 1106,
-      "gw_points": 21,
+      "total": 1154,
+      "gw_points": 69,
       "gw_hits": 0,
       "chips_used": [
         "bboost",
@@ -368,12 +368,12 @@
         },
         {
           "gw": 18,
-          "points": 21,
+          "points": 69,
           "hits": 0,
-          "net": 21,
-          "total": 1106,
-          "bench": 4,
-          "overall_rank": 329977
+          "net": 69,
+          "total": 1154,
+          "bench": 16,
+          "overall_rank": 371395
         }
       ]
     },
@@ -386,10 +386,10 @@
       "rank_movement": 1,
       "official_total": 1096,
       "gw_chip": null,
-      "gross_points": 1096,
+      "gross_points": 1150,
       "hits": 0,
-      "total": 1096,
-      "gw_points": 23,
+      "total": 1150,
+      "gw_points": 77,
       "gw_hits": 0,
       "chips_used": [
         "bboost",
@@ -552,12 +552,12 @@
         },
         {
           "gw": 18,
-          "points": 23,
+          "points": 77,
           "hits": 0,
-          "net": 23,
-          "total": 1096,
-          "bench": 0,
-          "overall_rank": 447667
+          "net": 77,
+          "total": 1150,
+          "bench": 8,
+          "overall_rank": 416656
         }
       ]
     },
@@ -570,10 +570,10 @@
       "rank_movement": -1,
       "official_total": 1075,
       "gw_chip": "freehit",
-      "gross_points": 1075,
+      "gross_points": 1137,
       "hits": 0,
-      "total": 1075,
-      "gw_points": 2,
+      "total": 1137,
+      "gw_points": 64,
       "gw_hits": 0,
       "chips_used": [
         "bboost",
@@ -737,12 +737,12 @@
         },
         {
           "gw": 18,
-          "points": 2,
+          "points": 64,
           "hits": 0,
-          "net": 2,
-          "total": 1075,
+          "net": 64,
+          "total": 1137,
           "bench": 0,
-          "overall_rank": 767710
+          "overall_rank": 576341
         }
       ]
     },
@@ -755,10 +755,10 @@
       "rank_movement": 0,
       "official_total": 1063,
       "gw_chip": "freehit",
-      "gross_points": 1063,
+      "gross_points": 1132,
       "hits": 0,
-      "total": 1063,
-      "gw_points": 6,
+      "total": 1132,
+      "gw_points": 75,
       "gw_hits": 0,
       "chips_used": [
         "bboost",
@@ -922,12 +922,12 @@
         },
         {
           "gw": 18,
-          "points": 6,
+          "points": 75,
           "hits": 0,
-          "net": 6,
-          "total": 1063,
-          "bench": 0,
-          "overall_rank": 1005832
+          "net": 75,
+          "total": 1132,
+          "bench": 8,
+          "overall_rank": 648853
         }
       ]
     },
@@ -940,10 +940,10 @@
       "rank_movement": 1,
       "official_total": 1058,
       "gw_chip": null,
-      "gross_points": 1058,
+      "gross_points": 1120,
       "hits": 0,
-      "total": 1058,
-      "gw_points": 26,
+      "total": 1120,
+      "gw_points": 88,
       "gw_hits": 0,
       "chips_used": [
         "bboost",
@@ -1105,12 +1105,12 @@
         },
         {
           "gw": 18,
-          "points": 26,
+          "points": 88,
           "hits": 0,
-          "net": 26,
-          "total": 1058,
-          "bench": -1,
-          "overall_rank": 1118902
+          "net": 88,
+          "total": 1120,
+          "bench": 16,
+          "overall_rank": 846469
         }
       ]
     },
@@ -1123,10 +1123,10 @@
       "rank_movement": -1,
       "official_total": 1052,
       "gw_chip": null,
-      "gross_points": 1052,
+      "gross_points": 1100,
       "hits": 0,
-      "total": 1052,
-      "gw_points": 13,
+      "total": 1100,
+      "gw_points": 61,
       "gw_hits": 0,
       "chips_used": [
         "freehit",
@@ -1289,12 +1289,12 @@
         },
         {
           "gw": 18,
-          "points": 13,
+          "points": 61,
           "hits": 0,
-          "net": 13,
-          "total": 1052,
-          "bench": 2,
-          "overall_rank": 1258318
+          "net": 61,
+          "total": 1100,
+          "bench": 6,
+          "overall_rank": 1242268
         }
       ]
     },
@@ -1307,10 +1307,10 @@
       "rank_movement": 0,
       "official_total": 1038,
       "gw_chip": null,
-      "gross_points": 1038,
+      "gross_points": 1057,
       "hits": 0,
-      "total": 1038,
-      "gw_points": 16,
+      "total": 1057,
+      "gw_points": 35,
       "gw_hits": 0,
       "chips_used": [
         "3xc",
@@ -1472,12 +1472,12 @@
         },
         {
           "gw": 18,
-          "points": 16,
+          "points": 35,
           "hits": 0,
-          "net": 16,
-          "total": 1038,
-          "bench": 4,
-          "overall_rank": 1619339
+          "net": 35,
+          "total": 1057,
+          "bench": 6,
+          "overall_rank": 2375057
         }
       ]
     },
@@ -1490,10 +1490,10 @@
       "rank_movement": 0,
       "official_total": 1023,
       "gw_chip": null,
-      "gross_points": 1027,
+      "gross_points": 1081,
       "hits": 4,
-      "total": 1023,
-      "gw_points": 9,
+      "total": 1077,
+      "gw_points": 63,
       "gw_hits": 0,
       "chips_used": [
         "3xc",
@@ -1657,12 +1657,12 @@
         },
         {
           "gw": 18,
-          "points": 9,
+          "points": 63,
           "hits": 0,
-          "net": 9,
-          "total": 1023,
-          "bench": 4,
-          "overall_rank": 2071542
+          "net": 63,
+          "total": 1077,
+          "bench": 7,
+          "overall_rank": 1810935
         }
       ]
     },
@@ -1675,10 +1675,10 @@
       "rank_movement": 1,
       "official_total": 1021,
       "gw_chip": null,
-      "gross_points": 1021,
+      "gross_points": 1071,
       "hits": 0,
-      "total": 1021,
-      "gw_points": 22,
+      "total": 1071,
+      "gw_points": 72,
       "gw_hits": 0,
       "chips_used": [
         "bboost",
@@ -1842,12 +1842,12 @@
         },
         {
           "gw": 18,
-          "points": 22,
+          "points": 72,
           "hits": 0,
-          "net": 22,
-          "total": 1021,
-          "bench": 4,
-          "overall_rank": 2134206
+          "net": 72,
+          "total": 1071,
+          "bench": 13,
+          "overall_rank": 1975873
         }
       ]
     },
@@ -1860,10 +1860,10 @@
       "rank_movement": -1,
       "official_total": 1016,
       "gw_chip": null,
-      "gross_points": 1020,
+      "gross_points": 1109,
       "hits": 4,
-      "total": 1016,
-      "gw_points": 11,
+      "total": 1105,
+      "gw_points": 100,
       "gw_hits": 0,
       "chips_used": [
         "wildcard",
@@ -2026,12 +2026,12 @@
         },
         {
           "gw": 18,
-          "points": 11,
+          "points": 100,
           "hits": 0,
-          "net": 11,
-          "total": 1016,
-          "bench": 12,
-          "overall_rank": 2293452
+          "net": 100,
+          "total": 1105,
+          "bench": 21,
+          "overall_rank": 1138692
         }
       ]
     },
@@ -2044,10 +2044,10 @@
       "rank_movement": 3,
       "official_total": 1012,
       "gw_chip": null,
-      "gross_points": 1012,
+      "gross_points": 1036,
       "hits": 0,
-      "total": 1012,
-      "gw_points": 24,
+      "total": 1036,
+      "gw_points": 48,
       "gw_hits": 0,
       "chips_used": [
         "freehit",
@@ -2211,12 +2211,12 @@
         },
         {
           "gw": 18,
-          "points": 24,
+          "points": 48,
           "hits": 0,
-          "net": 24,
-          "total": 1012,
-          "bench": 3,
-          "overall_rank": 2424128
+          "net": 48,
+          "total": 1036,
+          "bench": 6,
+          "overall_rank": 3048553
         }
       ]
     },
@@ -2229,10 +2229,10 @@
       "rank_movement": 1,
       "official_total": 1011,
       "gw_chip": "bboost",
-      "gross_points": 1011,
+      "gross_points": 1073,
       "hits": 0,
-      "total": 1011,
-      "gw_points": 22,
+      "total": 1073,
+      "gw_points": 84,
       "gw_hits": 0,
       "chips_used": [
         "freehit",
@@ -2396,12 +2396,12 @@
         },
         {
           "gw": 18,
-          "points": 22,
+          "points": 84,
           "hits": 0,
-          "net": 22,
-          "total": 1011,
+          "net": 84,
+          "total": 1073,
           "bench": 0,
-          "overall_rank": 2453892
+          "overall_rank": 1917459
         }
       ]
     },
@@ -2414,10 +2414,10 @@
       "rank_movement": -2,
       "official_total": 1010,
       "gw_chip": null,
-      "gross_points": 1018,
+      "gross_points": 1047,
       "hits": 8,
-      "total": 1010,
-      "gw_points": 12,
+      "total": 1039,
+      "gw_points": 41,
       "gw_hits": 0,
       "chips_used": [
         "wildcard",
@@ -2579,12 +2579,12 @@
         },
         {
           "gw": 18,
-          "points": 12,
+          "points": 41,
           "hits": 0,
-          "net": 12,
-          "total": 1010,
-          "bench": -1,
-          "overall_rank": 2495094
+          "net": 41,
+          "total": 1039,
+          "bench": 20,
+          "overall_rank": 2954965
         }
       ]
     },
@@ -2597,10 +2597,10 @@
       "rank_movement": -2,
       "official_total": 1007,
       "gw_chip": null,
-      "gross_points": 1007,
+      "gross_points": 1029,
       "hits": 0,
-      "total": 1007,
-      "gw_points": 15,
+      "total": 1029,
+      "gw_points": 37,
       "gw_hits": 0,
       "chips_used": [
         "bboost"
@@ -2761,12 +2761,12 @@
         },
         {
           "gw": 18,
-          "points": 15,
+          "points": 37,
           "hits": 0,
-          "net": 15,
-          "total": 1007,
-          "bench": 0,
-          "overall_rank": 2578269
+          "net": 37,
+          "total": 1029,
+          "bench": 3,
+          "overall_rank": 3266891
         }
       ]
     },
@@ -2779,10 +2779,10 @@
       "rank_movement": 1,
       "official_total": 978,
       "gw_chip": null,
-      "gross_points": 978,
+      "gross_points": 1013,
       "hits": 0,
-      "total": 978,
-      "gw_points": 16,
+      "total": 1013,
+      "gw_points": 51,
       "gw_hits": 0,
       "chips_used": [],
       "history": [
@@ -2941,12 +2941,12 @@
         },
         {
           "gw": 18,
-          "points": 16,
+          "points": 51,
           "hits": 0,
-          "net": 16,
-          "total": 978,
-          "bench": 8,
-          "overall_rank": 3593121
+          "net": 51,
+          "total": 1013,
+          "bench": 7,
+          "overall_rank": 3808924
         }
       ]
     },
@@ -2959,10 +2959,10 @@
       "rank_movement": -1,
       "official_total": 977,
       "gw_chip": "freehit",
-      "gross_points": 977,
+      "gross_points": 1032,
       "hits": 0,
-      "total": 977,
-      "gw_points": 4,
+      "total": 1032,
+      "gw_points": 59,
       "gw_hits": 0,
       "chips_used": [
         "3xc",
@@ -3126,12 +3126,12 @@
         },
         {
           "gw": 18,
-          "points": 4,
+          "points": 59,
           "hits": 0,
-          "net": 4,
-          "total": 977,
-          "bench": 12,
-          "overall_rank": 3642739
+          "net": 59,
+          "total": 1032,
+          "bench": 15,
+          "overall_rank": 3180278
         }
       ]
     },
@@ -3144,10 +3144,10 @@
       "rank_movement": 1,
       "official_total": 973,
       "gw_chip": null,
-      "gross_points": 973,
+      "gross_points": 1002,
       "hits": 0,
-      "total": 973,
-      "gw_points": 16,
+      "total": 1002,
+      "gw_points": 45,
       "gw_hits": 0,
       "chips_used": [],
       "history": [
@@ -3306,12 +3306,12 @@
         },
         {
           "gw": 18,
-          "points": 16,
+          "points": 45,
           "hits": 0,
-          "net": 16,
-          "total": 973,
-          "bench": 2,
-          "overall_rank": 3772142
+          "net": 45,
+          "total": 1002,
+          "bench": 9,
+          "overall_rank": 4183995
         }
       ]
     },
@@ -3324,10 +3324,10 @@
       "rank_movement": -1,
       "official_total": 966,
       "gw_chip": null,
-      "gross_points": 966,
+      "gross_points": 1020,
       "hits": 0,
-      "total": 966,
-      "gw_points": 6,
+      "total": 1020,
+      "gw_points": 60,
       "gw_hits": 0,
       "chips_used": [
         "bboost",
@@ -3490,12 +3490,12 @@
         },
         {
           "gw": 18,
-          "points": 6,
+          "points": 60,
           "hits": 0,
-          "net": 6,
-          "total": 966,
-          "bench": 2,
-          "overall_rank": 4031146
+          "net": 60,
+          "total": 1020,
+          "bench": 1,
+          "overall_rank": 3575109
         }
       ]
     },
@@ -3508,10 +3508,10 @@
       "rank_movement": 0,
       "official_total": 963,
       "gw_chip": null,
-      "gross_points": 967,
+      "gross_points": 998,
       "hits": 4,
-      "total": 963,
-      "gw_points": 25,
+      "total": 994,
+      "gw_points": 56,
       "gw_hits": 0,
       "chips_used": [
         "wildcard",
@@ -3675,12 +3675,12 @@
         },
         {
           "gw": 18,
-          "points": 25,
+          "points": 56,
           "hits": 0,
-          "net": 25,
-          "total": 963,
-          "bench": 8,
-          "overall_rank": 4151793
+          "net": 56,
+          "total": 994,
+          "bench": 6,
+          "overall_rank": 4476965
         }
       ]
     },
@@ -3693,10 +3693,10 @@
       "rank_movement": 0,
       "official_total": 939,
       "gw_chip": null,
-      "gross_points": 959,
+      "gross_points": 1003,
       "hits": 20,
-      "total": 939,
-      "gw_points": 9,
+      "total": 983,
+      "gw_points": 53,
       "gw_hits": 0,
       "chips_used": [],
       "history": [
@@ -3855,12 +3855,12 @@
         },
         {
           "gw": 18,
-          "points": 9,
+          "points": 53,
           "hits": 0,
-          "net": 9,
-          "total": 939,
+          "net": 53,
+          "total": 983,
           "bench": 3,
-          "overall_rank": 5005521
+          "overall_rank": 4853294
         }
       ]
     },
@@ -3873,10 +3873,10 @@
       "rank_movement": 3,
       "official_total": 918,
       "gw_chip": null,
-      "gross_points": 918,
+      "gross_points": 944,
       "hits": 0,
-      "total": 918,
-      "gw_points": 28,
+      "total": 944,
+      "gw_points": 54,
       "gw_hits": 0,
       "chips_used": [],
       "history": [
@@ -4035,12 +4035,12 @@
         },
         {
           "gw": 18,
-          "points": 28,
+          "points": 54,
           "hits": 0,
-          "net": 28,
-          "total": 918,
+          "net": 54,
+          "total": 944,
           "bench": 3,
-          "overall_rank": 5695681
+          "overall_rank": 6101602
         }
       ]
     },
@@ -4053,10 +4053,10 @@
       "rank_movement": -1,
       "official_total": 909,
       "gw_chip": "wildcard",
-      "gross_points": 909,
+      "gross_points": 973,
       "hits": 0,
-      "total": 909,
-      "gw_points": 7,
+      "total": 973,
+      "gw_points": 71,
       "gw_hits": 0,
       "chips_used": [
         "bboost",
@@ -4220,12 +4220,12 @@
         },
         {
           "gw": 18,
-          "points": 7,
+          "points": 71,
           "hits": 0,
-          "net": 7,
-          "total": 909,
-          "bench": 3,
-          "overall_rank": 5994797
+          "net": 71,
+          "total": 973,
+          "bench": 4,
+          "overall_rank": 5181155
         }
       ]
     },
@@ -4238,10 +4238,10 @@
       "rank_movement": -1,
       "official_total": 905,
       "gw_chip": "wildcard",
-      "gross_points": 905,
+      "gross_points": 945,
       "hits": 0,
-      "total": 905,
-      "gw_points": 10,
+      "total": 945,
+      "gw_points": 50,
       "gw_hits": 0,
       "chips_used": [
         "3xc",
@@ -4404,12 +4404,12 @@
         },
         {
           "gw": 18,
-          "points": 10,
+          "points": 50,
           "hits": 0,
-          "net": 10,
-          "total": 905,
-          "bench": 0,
-          "overall_rank": 6116964
+          "net": 50,
+          "total": 945,
+          "bench": 9,
+          "overall_rank": 6077781
         }
       ]
     },
@@ -4422,10 +4422,10 @@
       "rank_movement": -1,
       "official_total": 903,
       "gw_chip": null,
-      "gross_points": 903,
+      "gross_points": 961,
       "hits": 0,
-      "total": 903,
-      "gw_points": 12,
+      "total": 961,
+      "gw_points": 70,
       "gw_hits": 0,
       "chips_used": [
         "3xc",
@@ -4587,12 +4587,12 @@
         },
         {
           "gw": 18,
-          "points": 12,
+          "points": 70,
           "hits": 0,
-          "net": 12,
-          "total": 903,
+          "net": 70,
+          "total": 961,
           "bench": 5,
-          "overall_rank": 6182712
+          "overall_rank": 5576328
         }
       ]
     },
@@ -4605,10 +4605,10 @@
       "rank_movement": 0,
       "official_total": 901,
       "gw_chip": "freehit",
-      "gross_points": 901,
+      "gross_points": 967,
       "hits": 0,
-      "total": 901,
-      "gw_points": 18,
+      "total": 967,
+      "gw_points": 84,
       "gw_hits": 0,
       "chips_used": [
         "wildcard",
@@ -4771,12 +4771,12 @@
         },
         {
           "gw": 18,
-          "points": 18,
+          "points": 84,
           "hits": 0,
-          "net": 18,
-          "total": 901,
-          "bench": 1,
-          "overall_rank": 6243166
+          "net": 84,
+          "total": 967,
+          "bench": 3,
+          "overall_rank": 5378664
         }
       ]
     }
